@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "engine": "Chrome 159.0.8154.113",
+    "width": 1920,
+    "height": 1080,
+    "dpr": 1,
+    "count": 2400,
+    "seconds": 60,
+    "date": "2026-12-22T16:43:57.272Z",
+    "cpu": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+    "os": "darwin 25.6.0 x64",
+    "load": [
+      165.85986328125,
+      204.44970703125,
+      185.99365234375
+    ],
+    "build": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+    "method": "Unmodified rAF, Playwright mouse.wheel trusted browser input, cosine zoom at the centre, full graph in view, no screen recorder on the measured page."
+  },
+  "initial": {
+    "fps": 60,
+    "visible": 2400,
+    "rendered": 355,
+    "nodes": 2400,
+    "edges": 2886,
+    "frameMs": 0.5976251659166211,
+    "backend": "WebGL 2",
+    "simulation": {
+      "cells": 5905,
+      "visits": 142751,
+      "depth": 8,
+      "speed": 0.29547478468589866,
+      "tick": 186,
+      "ms": 38.30000000074506,
+      "hz": 42.01198512094841,
+      "worker": true,
+      "settled": false
+    },
+    "view": {
+      "x": -99.530029296875,
+      "y": 95.16460020400865,
+      "zoom": 0.1955073769332821
+    },
+    "revision": 1,
+    "history": 1,
+    "selection": [],
+    "storage": "IndexedDB"
+  },
+  "final": {
+    "fps": 60,
+    "visible": 2400,
+    "rendered": 4080,
+    "nodes": 2400,
+    "edges": 2886,
+    "frameMs": 0.3900860407136112,
+    "backend": "WebGL 2",
+    "simulation": {
+      "cells": 5957,
+      "visits": 142755,
+      "depth": 8,
+      "speed": 0.029266707288000956,
+      "tick": 2409,
+      "ms": 7.099999997764826,
+      "hz": 26.109581211249477,
+      "worker": true,
+      "settled": false
+    },
+    "view": {
+      "x": -99.530029296875,
+      "y": 180.5621637591687,
+      "zoom": 0.13112020683181916
+    },
+    "revision": 1,
+    "history": 1,
+    "selection": [],
+    "storage": "IndexedDB"
+  },
+  "measurements": {
+    "intervals": 3600,
+    "seconds": 59.998,
+    "fps": 60.002,
+    "intervalMs": {
+      "min": 16.5,
+      "median": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "max": 16.8
+    },
+    "over25ms": 0,
+    "over50ms": 0,
+    "mainDrawMs": {
+      "min": 0.1,
+      "median": 0.3,
+      "p95": 1.4,
+      "p99": 2,
+      "max": 3.6
+    },
+    "visible": {
+      "min": 2400,
+      "median": 2400,
+      "p95": 2400,
+      "p99": 2400,
+      "max": 2400
+    },
+    "zoom": {
+      "min": 0.123,
+      "median": 0.155,
+      "p95": 0.194,
+      "p99": 0.195,
+      "max": 0.196
+    },
+    "physicsSteps": 2156,
+    "calls": 1198,
+    "received": 1198,
+    "trusted": 1198,
+    "loadAtEnd": [
+      239.75341796875,
+      215.5224609375,
+      191.55078125
+    ],
+    "errors": []
+  }
+}
