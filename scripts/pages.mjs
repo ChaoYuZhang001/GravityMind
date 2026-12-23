@@ -16,13 +16,21 @@ const summary = JSON.parse(
 )
 const sha = createHash('sha256').update(app).digest('hex')
 assert.equal(summary.sha, sha, 'Regenerate the measurements and report for this build first.')
+// Otherwise Chrome requests /favicon.ico outside this project's Pages path.
+const icon = app.toString('utf8').match(/<link rel="icon" href="data:image\/svg\+xml,[^"]+">/)?.[0]
+assert.ok(icon, 'Expected the self-contained GravityMind favicon')
 const pages = report
+  .replace('<title>', () => icon + '\n    <title>')
   .replace('href="../dist/index.html"', 'href="../"')
   .replace(
     'href="README.md"',
     'href="https://github.com/ChaoYuZhang001/GravityMind/blob/main/verification/README.md"',
   )
-assert.ok(pages.includes('href="../"') && pages.includes('/blob/main/verification/README.md'))
+assert.ok(
+  pages.includes(icon) &&
+    pages.includes('href="../"') &&
+    pages.includes('/blob/main/verification/README.md'),
+)
 const files = new Map([
   ['.nojekyll', ''],
   ['index.html', app],
