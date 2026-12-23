@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8fafd">
+<meta name="description" content="引力思域 GravityMind · 用物理模拟探索想法之间的联系">
+<title>引力思域 · GravityMind</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Crect%20width='40'%20height='40'%20rx='11'%20fill='%233863ff'/%3E%3Cg%20stroke='white'%20fill='none'%20stroke-width='2'%3E%3Cellipse%20cx='20'%20cy='20'%20rx='17'%20ry='7'%20transform='rotate(-38%2020%2020)'/%3E%3Cellipse%20cx='20'%20cy='20'%20rx='9'%20ry='15'%20transform='rotate(-38%2020%2020)'/%3E%3C/g%3E%3Ccircle%20cx='20'%20cy='20'%20r='4'%20fill='white'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<header id="top">
+  <div class="identity">
+    <button data-act="about" class="logo" aria-label="关于引力思域" data-tip="引力思域"><span id="brand"></span><span>GravityMind</span></button>
+    <span class="divider"></span>
+    <button data-act="file" class="doc-button" aria-label="画布菜单" aria-haspopup="menu"><strong id="title">人机共生研究</strong><i data-icon="down" data-size="15"></i></button>
+    <button class="save-state" data-act="save" aria-label="本地保存状态" data-tip="已保存到本机"><i data-icon="cloud" data-size="18"></i></button>
+  </div>
+  <nav class="actions" aria-label="画布操作">
+    <button class="search-btn" data-act="search" aria-label="搜索节点"><i data-icon="search" data-size="17"></i><span>搜索节点</span><kbd>⌘ K</kbd></button>
+    <div class="pair desktop">
+      <button class="icon" data-act="undo" data-tip="撤销  ⌘ Z"><i data-icon="undo" data-size="19"></i></button>
+      <button class="icon" data-act="redo" data-tip="重做  ⇧ ⌘ Z" disabled><i data-icon="redo" data-size="19"></i></button>
+    </div>
+    <span class="divider desktop"></span>
+    <div class="pair">
+      <button class="icon desktop" data-act="sound" data-tip="关闭音效  M"><i data-icon="sound" data-size="19"></i></button>
+      <button class="icon" data-act="settings" data-tip="画布设置"><i data-icon="settings" data-size="19"></i></button>
+    </div>
+    <button class="primary run-btn" data-act="infer" id="run" aria-label="推演模式"><i data-icon="spark" data-size="18"></i><span>推演模式</span></button>
+  </nav>
+</header>
+<main id="workspace" aria-label="无限画布">
+  <div id="grid" aria-hidden="true"></div>
+  <canvas id="gpu" hidden></canvas>
+  <canvas id="field" tabindex="0" role="application" aria-label="引力画布。双击新建节点，按空格拖动画布，按斜杠搜索，按问号查看快捷键"></canvas>
+  <div id="empty" hidden><div id="empty-logo"></div><h2>从一个灵感开始</h2><p>双击空白处，或按 N 添加节点</p><button class="primary" data-act="newIdea"><i data-icon="plus"></i>添加灵感</button></div>
+  <div id="hud" class="hide-focus">
+    <button class="field-state" data-act="simulate" data-tip="暂停物理模拟"><span id="live-dot"></span><span id="sim-label">引力场运行中</span><i data-icon="pause" data-size="12"></i></button>
+    <span class="divider"></span>
+    <button class="stats-button" data-act="stats" data-tip="查看系统数据"><span><b id="nodes-count">21</b> 节点</span><span><b id="links-count">24</b> 连线</span><span id="conflicts"></span></button>
+  </div>
+  <div id="corner" class="hide-focus">
+    <button class="small-tile" data-act="layers" data-tip="图层与显示" aria-label="图层与显示"><i data-icon="layers" data-size="17"></i><span>图层</span><i data-icon="down" data-size="13"></i></button>
+  </div>
+  <div role="toolbar" aria-label="画布工具" id="tools" class="panel hide-focus">
+    <button class="icon selected" data-act="pointer" data-tip="选择  V"><i data-icon="pointer" data-size="21"></i></button>
+    <button class="icon" data-act="hand" data-tip="平移  H"><i data-icon="hand" data-size="21"></i></button>
+    <button class="icon" data-act="box" data-tip="框选  B"><i data-icon="box" data-size="21"></i></button>
+    <span class="divider"></span>
+    <button class="icon" data-act="add" data-tip="添加节点  N"><i data-icon="add" data-size="22"></i></button>
+    <button class="icon" data-act="link" data-tip="连接节点  L"><i data-icon="wire" data-size="22"></i></button>
+    <span class="divider"></span>
+    <button class="icon" data-act="focus" data-tip="专注模式  F"><i data-icon="max" data-size="19"></i></button>
+  </div>
+  <button class="panel leave-focus" data-act="focus" hidden><i data-icon="min" data-size="16"></i>退出专注</button>
+  <div id="zoom" class="panel hide-focus">
+    <button class="icon" data-act="zoomOut" data-tip="缩小  −"><i data-icon="minus"></i></button>
+    <button id="percent" data-act="resetZoom" data-tip="回到 100% 缩放">100%</button>
+    <button class="icon" data-act="zoomIn" data-tip="放大  +"><i data-icon="plus"></i></button>
+    <span class="divider"></span>
+    <button class="icon" data-act="fit" data-tip="适应画布  0"><i data-icon="fit" data-size="19"></i></button>
+  </div>
+  <section id="time" class="panel hide-focus" aria-label="撤销重做时间轴">
+    <div id="details" hidden>
+      <div class="row between"><strong id="step-label"></strong><button class="subtle" data-act="latest">回到最新<i data-icon="next" data-size="13"></i></button></div>
+      <div id="timeline-list"></div>
+    </div>
+    <div class="time-row">
+      <button class="time-title" data-act="timeline" data-tip="时间轴  T"><i data-icon="history"></i><span>时间轴</span></button>
+      <span class="divider"></span>
+      <button id="play" class="transport" data-act="play" data-tip="回放历史"><i data-icon="play" data-size="16"></i></button>
+      <div class="rail">
+        <div id="line"></div><div id="ticks"></div><div id="knob"></div>
+        <input type="range" id="scrub" min="0" max="9" step="1" value="9" aria-label="跳转到历史版本">
+      </div>
+      <button id="step-counter" data-act="timeline"><b>10</b><span>/</span>10</button>
+      <button class="icon" id="expand" data-act="timeline" data-tip="展开历史记录"><i data-icon="up" data-size="15"></i></button>
+    </div>
+  </section>
+  <aside id="overview" class="panel hide-focus" aria-label="缩略地图">
+    <canvas id="map" aria-label="点击小地图移动视角"></canvas>
+    <button data-act="map" class="mini-hide" data-tip="收起小地图"><i data-icon="min" data-size="13"></i></button>
+  </aside>
+  <button class="icon panel hide-focus" data-act="help" id="help" data-tip="帮助与快捷键  ?"><i data-icon="help" data-size="19"></i></button>
+  <div id="floating" hidden></div>
+  <div id="hint" class="panel" hidden></div>
+  <div id="rail-tip" hidden></div>
+  <section id="side" class="panel" hidden aria-label="属性面板"></section>
+  <div id="drop" hidden><i data-icon="import" data-size="32"></i><strong>松开以导入画布</strong><span>GravityMind JSON</span></div>
+</main>
+<div id="popover" class="panel" hidden></div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<div id="tip" role="tooltip" hidden></div>
+<dialog id="modal"></dialog>
+<input type="file" id="input-file" accept=".json,.gravitymind,application/json" hidden>
+<noscript>请启用 JavaScript 以打开引力思域。</noscript>
+<script>/*APP*/</script>
+<!--
+GravityMind · Original code and visual system
+/*LICENSE*/
+-->
+</body>
+</html>

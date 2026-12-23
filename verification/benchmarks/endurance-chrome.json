@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "date": "2026-12-22T16:56:38.802Z",
+    "engine": "Chrome 159.0.8154.113",
+    "os": "darwin 25.6.0 x64",
+    "cpu": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+    "load": [
+      348.76513671875,
+      359.52783203125,
+      288.47216796875
+    ],
+    "size": "1920x1080x1",
+    "scene": "galaxy-2400.gravitymind.json",
+    "theme": "dark",
+    "targetSeconds": 120,
+    "input": "Playwright mouse.wheel on production HTML, trusted browser events",
+    "buildSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d"
+  },
+  "initial": {
+    "fps": 4.737585158093216,
+    "visible": 2400,
+    "rendered": 28,
+    "nodes": 2400,
+    "edges": 2886,
+    "frameMs": 2.0064831622098995,
+    "backend": "WebGL 2",
+    "simulation": {
+      "cells": 5909,
+      "visits": 142756,
+      "depth": 8,
+      "speed": 0.3544419214599161,
+      "tick": 177,
+      "ms": 27.5,
+      "hz": 28.94838076063171,
+      "worker": true,
+      "settled": false
+    },
+    "view": {
+      "x": -99.530029296875,
+      "y": 95.16460020400865,
+      "zoom": 0.1955073769332821
+    },
+    "revision": 1,
+    "history": 1,
+    "selection": [],
+    "storage": "IndexedDB"
+  },
+  "final": {
+    "fps": 60,
+    "visible": 2400,
+    "rendered": 7281,
+    "nodes": 2400,
+    "edges": 2886,
+    "frameMs": 0.3987077327781386,
+    "backend": "WebGL 2",
+    "simulation": {
+      "cells": 5957,
+      "visits": 142743,
+      "depth": 8,
+      "speed": 0.007774517715109308,
+      "tick": 2712,
+      "ms": 28.199999999254942,
+      "hz": 27.579228566684712,
+      "worker": true,
+      "settled": true
+    },
+    "view": {
+      "x": -99.530029296875,
+      "y": 117.31547236321316,
+      "zoom": 0.17341864200360044
+    },
+    "revision": 1,
+    "history": 1,
+    "selection": [],
+    "storage": "IndexedDB"
+  },
+  "measurements": {
+    "intervals": 6788,
+    "frameClock": {
+      "seconds": 117.545,
+      "fps": 57.748,
+      "gapMs": {
+        "min": 16.5,
+        "median": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "max": 3516.5
+      },
+      "over25ms": 20,
+      "over50ms": 8
+    },
+    "afterDraw": {
+      "seconds": 117.545,
+      "fps": 57.748,
+      "gapMs": {
+        "min": 1.6,
+        "median": 16.7,
+        "p95": 19.2,
+        "p99": 21.2,
+        "max": 3518.3
+      },
+      "over25ms": 26,
+      "over50ms": 14
+    },
+    "mainDrawMs": {
+      "min": 0,
+      "median": 0.3,
+      "p95": 1.9,
+      "p99": 3,
+      "max": 11.3
+    },
+    "visibility": {
+      "min": 2400,
+      "median": 2400,
+      "p95": 2400,
+      "p99": 2400,
+      "max": 2400
+    },
+    "zoom": {
+      "min": 0.119,
+      "median": 0.153,
+      "p95": 0.194,
+      "p99": 0.195,
+      "max": 0.196
+    },
+    "changedZoomFrames": 4614,
+    "physicsSteps": 2453,
+    "longAnimationFrameEntries": 16,
+    "calls": 2165,
+    "browserEvents": 2165,
+    "trusted": 2165,
+    "loadAtEnd": [
+      632.32275390625,
+      438.6875,
+      329.71240234375
+    ],
+    "errors": []
+  }
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "name": "intro",
+    "captions": [
+      "引力思域",
+      "GravityMind",
+      "一张会推演的无限画布"
+    ],
+    "boundsPx": [
+      88,
+      376,
+      855,
+      685
+    ],
+    "marginsLTRB": [
+      88,
+      376,
+      1064,
+      394
+    ]
+  },
+  {
+    "name": "end",
+    "captions": [
+      "引力思域",
+      "GravityMind",
+      "离线创作，随时带走你的画布"
+    ],
+    "boundsPx": [
+      88,
+      376,
+      855,
+      687
+    ],
+    "marginsLTRB": [
+      88,
+      376,
+      1064,
+      392
+    ]
+  },
+  {
+    "name": "compare",
+    "captions": [
+      "09  /  DESKTOP  +  MOBILE",
+      "同一张画布，两种视野",
+      "桌面端",
+      "鼠标滚轮缩放",
+      "竖屏端",
+      "双指捏合缩放"
+    ],
+    "boundsPx": [
+      74,
+      59,
+      1709,
+      1005
+    ],
+    "marginsLTRB": [
+      74,
+      59,
+      210,
+      74
+    ]
+  },
+  {
+    "name": "matter",
+    "captions": [
+      "01  /  MASS + CHARGE",
+      "为灵感赋予质量与电荷"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      476,
+      918
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1443,
+      161
+    ]
+  },
+  {
+    "name": "seed",
+    "captions": [
+      "02  /  SEMANTIC GRAVITY",
+      "相近的想法自动聚拢"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      440,
+      918
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1479,
+      161
+    ]
+  },
+  {
+    "name": "tension",
+    "captions": [
+      "03  /  LOGICAL TENSION",
+      "红色张力线标出冲突"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      439,
+      918
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1480,
+      161
+    ]
+  },
+  {
+    "name": "cascade",
+    "captions": [
+      "04  /  CHAIN REACTION",
+      "一键启动连锁推演"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      402,
+      918
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1517,
+      161
+    ]
+  },
+  {
+    "name": "cascade2",
+    "captions": [
+      "04  /  DERIVATION  /  02",
+      "从分级授权到动态接管阈值"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      550,
+      918
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1369,
+      161
+    ]
+  },
+  {
+    "name": "cascade3",
+    "captions": [
+      "04  /  DERIVATION  /  03",
+      "生成对照实验，追溯每步依据"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      587,
+      920
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1332,
+      159
+    ]
+  },
+  {
+    "name": "time",
+    "captions": [
+      "05  /  HISTORY",
+      "撤销、重做与时间轴回放"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      513,
+      918
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1406,
+      161
+    ]
+  },
+  {
+    "name": "replay",
+    "captions": [
+      "05  /  REPLAY  /  2x",
+      "从第八版开始两倍速回放"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      513,
+      918
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1406,
+      161
+    ]
+  },
+  {
+    "name": "exchange",
+    "captions": [
+      "06  /  OPEN JSON",
+      "导入导出，保留推演依据"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      513,
+      920
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1406,
+      159
+    ]
+  },
+  {
+    "name": "scale",
+    "captions": [
+      "07  /  BARNES-HUT",
+      "四叉树加速大规模引力计算"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      550,
+      918
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1369,
+      161
+    ]
+  },
+  {
+    "name": "live",
+    "captions": [
+      "08  /  10 SEC  /  ZOOM TEST",
+      "2,400 节点同屏，平均 60.0 FPS"
+    ],
+    "boundsPx": [
+      58,
+      826,
+      648,
+      920
+    ],
+    "marginsLTRB": [
+      58,
+      826,
+      1271,
+      159
+    ]
+  }
+]

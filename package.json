@@ -1,0 +1,46 @@
+{
+  "name": "gravitymind",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "引力思域 · 离线知识推演画布",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test.mjs",
+    "test:browser": "node scripts/browser.mjs",
+    "bench": "node scripts/bench.mjs",
+    "dev": "node scripts/dev.mjs",
+    "test:integration": "node scripts/integration.mjs",
+    "test:release": "node scripts/check-release.mjs",
+    "test:webkit": "node scripts/browser.mjs --webkit && node scripts/integration.mjs --webkit && node scripts/check-release.mjs --webkit",
+    "check": "pnpm run typecheck && pnpm run build && pnpm test",
+    "samples": "node scripts/examples.mjs",
+    "bench:wheel": "node scripts/wheel.mjs",
+    "film:preview": "node scripts/showcase/record.mjs --preview",
+    "film:live": "node scripts/showcase/live.mjs",
+    "film:record": "node scripts/showcase/record.mjs",
+    "film": "node scripts/showcase/render.mjs",
+    "film:post": "node scripts/showcase/render.mjs --post-only",
+    "film:check": "python3 scripts/showcase/quality.py",
+    "bench:endurance": "node scripts/endurance.mjs",
+    "audit": "node scripts/audit.mjs",
+    "report": "node scripts/report/generate.mjs",
+    "test:accuracy": "node scripts/accuracy.mjs",
+    "test:report": "node scripts/report/check.mjs",
+    "film:playback": "node scripts/showcase/playback.mjs",
+    "test:large": "node scripts/large-workflow.mjs",
+    "film:align": "python3 scripts/showcase/align.py"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "typescript": "5.9.3",
+    "lucide": "1.8.0",
+    "playwright-core": "1.62.1",
+    "ajv": "8.17.1"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "outro",
+  "htmlSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "source": "png",
+  "frames": 240,
+  "cues": [],
+  "events": [
+    {
+      "frame": 96,
+      "name": "return to the central idea",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 810,
+          "top": 0,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 4,
+        "revision": 10,
+        "selection": []
+      }
+    }
+  ],
+  "errors": [],
+  "physicsDelivery": "wall clock",
+  "browser": "159.0.8154.113",
+  "css": [
+    1440,
+    810
+  ],
+  "deviceScaleFactor": 1.3333333333333333,
+  "pixels": [
+    1920,
+    1080
+  ],
+  "description": "Unmodified offline application, Playwright input, deterministic 60 Hz animation clock. One Chromium compositor capture for each video frame. Runtime metrics captured separately on wall clock."
+}

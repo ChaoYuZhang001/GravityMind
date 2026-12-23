@@ -1,0 +1,12 @@
+{
+  "engine": "webkit",
+  "browser": "26.5",
+  "tests": [
+    "380 nodes through the semantic worker, explicit connection and manual suppression preserved",
+    "undo and redo restore the exact graph before and after asynchronous analysis",
+    "export dense GPU graph to PNG",
+    "five-step derivation follows previous results in reduced-motion mode",
+    "all recorded operations offline without external network requests",
+    "Canvas 2D, main-thread physics and localStorage recovery when three browser capabilities are absent"
+  ]
+}

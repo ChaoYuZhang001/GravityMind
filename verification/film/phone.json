@@ -1,0 +1,114 @@
+{
+  "id": "phone",
+  "htmlSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "source": "png",
+  "frames": 372,
+  "cues": [
+    {
+      "time": 0.6666666666666663,
+      "cue": "focus",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 783.99,
+          "end": 782.42202,
+          "life": 0.28,
+          "volume": 0.034,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1571.89995,
+          "end": 1567.98,
+          "life": 0.1148,
+          "volume": 0.009520000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 2359.8098999999997,
+          "end": 2351.9700000000003,
+          "life": 0.06440000000000001,
+          "volume": 0.00272,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "frame": 41,
+      "tap": "@create"
+    },
+    {
+      "frame": 61,
+      "name": "portrait touch inspector",
+      "state": {
+        "doc": "人机共生研究",
+        "side": "node",
+        "canvas": {
+          "x": 0,
+          "y": 56,
+          "width": 390,
+          "height": 788,
+          "top": 56,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 21,
+        "revision": 10,
+        "selection": [
+          "create"
+        ]
+      }
+    },
+    {
+      "frame": 182,
+      "tap": "#side button[data-act=\"close\"]"
+    },
+    {
+      "frame": 336,
+      "name": "two-finger pinch",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 56,
+          "width": 390,
+          "height": 788,
+          "top": 56,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 21,
+        "revision": 10,
+        "selection": []
+      }
+    }
+  ],
+  "errors": [],
+  "physicsDelivery": "wall clock",
+  "browser": "159.0.8154.113",
+  "css": [
+    390,
+    844
+  ],
+  "deviceScaleFactor": 2,
+  "pixels": [
+    780,
+    1688
+  ],
+  "description": "Unmodified offline application, Playwright input, deterministic 60 Hz animation clock. One Chromium compositor capture for each video frame. Runtime metrics captured separately on wall clock."
+}

@@ -1,0 +1,47 @@
+{
+  "format": "gravitymind",
+  "version": 1,
+  "name": "远程办公实验",
+  "nodes": [
+    {
+      "id": "a",
+      "title": "支持远程办公",
+      "x": -165,
+      "y": -40,
+      "mass": 7.5,
+      "charge": 2.5,
+      "color": "teal",
+      "glyph": "globe"
+    },
+    {
+      "id": "b",
+      "title": "反对远程办公",
+      "x": 165,
+      "y": -40,
+      "mass": 7,
+      "charge": 2,
+      "color": "rose",
+      "glyph": "user"
+    },
+    {
+      "id": "c",
+      "title": "弹性工作日",
+      "x": 0,
+      "y": 160,
+      "mass": 4.5,
+      "charge": -1,
+      "glyph": "idea",
+      "trace": {
+        "rule": "冲突调和",
+        "parents": ["a", "b"],
+        "depth": 1,
+        "rationale": "按任务类型区分需要共同在场的时间和适合专注的时间。"
+      }
+    }
+  ],
+  "edges": [
+    { "id": "ab", "from": "a", "to": "b", "kind": "conflict", "reason": "对团队工作地点的要求相反。" },
+    { "id": "ac", "from": "a", "to": "c", "kind": "derive" },
+    { "id": "bc", "from": "b", "to": "c", "kind": "derive" }
+  ]
+}

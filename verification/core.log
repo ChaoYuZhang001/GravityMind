@@ -1,0 +1,36 @@
+$ pnpm run typecheck && pnpm run build && pnpm test
+$ tsc --noEmit
+$ node scripts/build.mjs
+GravityMind  ·  dist/index.html  ·  225.9 KiB
+$ node scripts/test.mjs
+{ theta: 0, relativeRMS: 9.380625278434383e-16, interactions: 261632 }
+{ theta: 0.72, relativeRMS: 0.03355234970348817, interactions: 22992 }
+{ theta: 0.84, relativeRMS: 0.05490068569436897, interactions: 18506 }
+2400, ms {
+  p50: 32.488688999999795,
+  p95: 106.56827199999952,
+  visits: 142531,
+  quadratic: 5757600
+}
+✔ Barnes–Hut θ=0 and approximate mixed charge acceleration versus independent all-pairs (232.239639ms)
+✔ finite results with empty, coincident and pinned particles (390.352694ms)
+✔ charge sign changes direction, larger source mass increases acceleration (0.919086ms)
+✔ semantic spring pulls distant concepts together, contradictions repel (3.002825ms)
+✔ classify Chinese synonyms, polar propositions and English negation (93.480722ms)
+✔ automatic links respect manual overrides and suppressions (3.74443ms)
+✔ three-step reaction uses the previous result as a premise and preserves provenance (109.309139ms)
+✔ undo, redo, scrub, branch, history bound (2.153639ms)
+✔ valid round trip, malformed and dangling references rejected (53.124239ms)
+✔ stress scene has valid topology, stable integrator and subquadratic work (3936.88637ms)
+✔ open schema agrees with the sample, minimal document, 2400-node graph and generated trace (1522.650182ms)
+✔ zoom keeps arbitrary off-center points under the cursor in both orientations (1.848324ms)
+✔ derived node avoids the conflict midpoint and does not cover its badge (79.982214ms)
+✔ repeated layout from one revision yields identical results (5.88694ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7747.037295

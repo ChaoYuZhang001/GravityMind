@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "date": "2026-12-22T16:52:31.372Z",
+    "cpu": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+    "threads": 16,
+    "os": "darwin 25.6.0 x64",
+    "engine": "Chrome 159.0.8154.113",
+    "headless": true,
+    "buildSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+    "documentBytes": 231329,
+    "durationSeconds": 30,
+    "warmupSeconds": 6,
+    "protocol": "WheelEvents through live canvas, cosine zoom plus moving focus. Wall-clock rAF samples. All data points and links retained. Browser profiles isolated per scene."
+  },
+  "results": [
+    {
+      "size": "1920x1080x1",
+      "requested": 20000,
+      "baseline": {
+        "gpu": "ANGLE (Intel, ANGLE Metal Renderer: Intel(R) UHD Graphics 630, Unspecified Version)",
+        "raf": 60.003189538314324
+      },
+      "loadAvg": [
+        384.67919921875,
+        313.69921875,
+        251.13818359375
+      ],
+      "speedLimit": 46,
+      "importBytes": 9202460,
+      "initial": {
+        "fps": 59.990001666388714,
+        "visible": 20000,
+        "rendered": 479,
+        "nodes": 20000,
+        "edges": 24817,
+        "frameMs": 1.5117077673609822,
+        "backend": "WebGL 2",
+        "simulation": {
+          "cells": 47621,
+          "visits": 1624729,
+          "depth": 10,
+          "speed": 8.276793444465762,
+          "tick": 19,
+          "ms": 518.0999999977648,
+          "hz": 2.6473109192358657,
+          "worker": true,
+          "settled": false
+        },
+        "view": {
+          "x": 80.2646484375,
+          "y": 433.7488804950734,
+          "zoom": 0.07073901500135307
+        },
+        "revision": 1,
+        "history": 1,
+        "selection": [],
+        "storage": "IndexedDB"
+      },
+      "final": {
+        "fps": 30.971738288811327,
+        "visible": 20000,
+        "rendered": 2312,
+        "nodes": 20000,
+        "edges": 24817,
+        "frameMs": 2.8313298477568227,
+        "backend": "WebGL 2",
+        "simulation": {
+          "cells": 47773,
+          "visits": 1627310,
+          "depth": 10,
+          "speed": 2.5739749629603237,
+          "tick": 89,
+          "ms": 506,
+          "hz": 1.9591828293442848,
+          "worker": true,
+          "settled": false
+        },
+        "view": {
+          "x": 63.48407318545799,
+          "y": 94.87453844850359,
+          "zoom": 0.06781061652102635
+        },
+        "revision": 1,
+        "history": 1,
+        "selection": [],
+        "storage": "IndexedDB"
+      },
+      "intervals": 1779,
+      "ms": 30015.4,
+      "fps": 59.27,
+      "frameIntervalMs": {
+        "min": 16.5,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 116.6
+      },
+      "mainThreadDrawMs": {
+        "min": 0.7,
+        "median": 1.5,
+        "p95": 4.5,
+        "p99": 7.4,
+        "max": 20.4
+      },
+      "visible": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "p99": 20000,
+        "max": 20000
+      },
+      "zoom": {
+        "min": 0.046,
+        "median": 0.057,
+        "p95": 0.07,
+        "p99": 0.071,
+        "max": 0.071
+      },
+      "slowOver25ms": 8,
+      "slowOver50ms": 4,
+      "workerSteps": 67,
+      "workerSamples": 67,
+      "workerMs": {
+        "min": 228.6,
+        "median": 461.7,
+        "p95": 576.2,
+        "p99": 615.9,
+        "max": 656.2
+      },
+      "speedLimitEnd": 42,
+      "loadAvgEnd": [
+        407.95654296875,
+        333.73876953125,
+        262.61279296875
+      ],
+      "errors": []
+    }
+  ]
+}

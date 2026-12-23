@@ -1,0 +1,57 @@
+[
+  {
+    "name": "orbit",
+    "start": 0,
+    "frames": 372
+  },
+  {
+    "name": "matter",
+    "start": 6,
+    "frames": 492
+  },
+  {
+    "name": "seed",
+    "start": 14,
+    "frames": 492
+  },
+  {
+    "name": "tension",
+    "start": 22,
+    "frames": 372
+  },
+  {
+    "name": "cascade",
+    "start": 28,
+    "frames": 732
+  },
+  {
+    "name": "time",
+    "start": 40,
+    "frames": 612
+  },
+  {
+    "name": "exchange",
+    "start": 50,
+    "frames": 372
+  },
+  {
+    "name": "scale",
+    "start": 56,
+    "frames": 372
+  },
+  {
+    "name": "live",
+    "start": 62,
+    "frames": 252
+  },
+  {
+    "name": "wide",
+    "start": 66,
+    "frames": 372
+  },
+  {
+    "name": "outro",
+    "start": 72,
+    "frames": 240
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "id": "tension",
+  "htmlSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "source": "png",
+  "frames": 372,
+  "cues": [
+    {
+      "time": 1.7999999999999998,
+      "cue": "conflict",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 330,
+          "end": 294,
+          "life": 0.28,
+          "volume": 0.036,
+          "attack": 0.005,
+          "wave": "triangle",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 349,
+          "end": 349,
+          "life": 0.23,
+          "volume": 0.018,
+          "attack": 0.008,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.11,
+          "hz": 587.33,
+          "end": 586.15534,
+          "life": 0.62,
+          "volume": 0.02,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.11,
+          "hz": 1177.59665,
+          "end": 1174.66,
+          "life": 0.2542,
+          "volume": 0.005600000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.11,
+          "hz": 1767.8633,
+          "end": 1761.9900000000002,
+          "life": 0.1426,
+          "volume": 0.0016,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 4.466666666666668,
+      "cue": "touch",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 840,
+          "end": 510,
+          "life": 0.064,
+          "volume": 0.029,
+          "attack": 0.002,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "frame": 104,
+      "target": null,
+      "hit": [
+        "field",
+        null
+      ],
+      "at": {
+        "x": 1003.5446528314543,
+        "y": 409.0485919207573
+      }
+    },
+    {
+      "frame": 136,
+      "name": "red tension · evidence",
+      "state": {
+        "doc": "人机共生研究",
+        "side": "edge",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 20,
+        "revision": 10,
+        "selection": []
+      }
+    },
+    {
+      "frame": 257,
+      "target": "#side button[data-act=\"close\"]",
+      "hit": [
+        "close",
+        "关闭"
+      ],
+      "at": {
+        "x": 1387.5,
+        "y": 120.5
+      }
+    },
+    {
+      "frame": 314,
+      "name": "review conflict",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 21,
+        "revision": 10,
+        "selection": []
+      }
+    }
+  ],
+  "errors": [],
+  "physicsDelivery": "wall clock",
+  "browser": "159.0.8154.113",
+  "css": [
+    1440,
+    810
+  ],
+  "deviceScaleFactor": 1.3333333333333333,
+  "pixels": [
+    1920,
+    1080
+  ],
+  "description": "Unmodified offline application, Playwright input, deterministic 60 Hz animation clock. One Chromium compositor capture for each video frame. Runtime metrics captured separately on wall clock."
+}

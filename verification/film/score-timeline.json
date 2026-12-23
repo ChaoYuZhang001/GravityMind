@@ -1,0 +1,319 @@
+{
+  "sampleRate": 48000,
+  "samples": 3648000,
+  "duration": 76,
+  "stereo": true,
+  "bpm": 120,
+  "composition": "Orbital study in D",
+  "rmsDb": -18.149,
+  "events": [
+    {
+      "source": "orbit",
+      "time": 4.66667,
+      "frame": 280,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "matter",
+      "time": 6.75,
+      "frame": 405,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "matter",
+      "time": 8.63333,
+      "frame": 518,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "matter",
+      "time": 9.98333,
+      "frame": 599,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "matter",
+      "time": 12.71667,
+      "frame": 763,
+      "cue": "drop",
+      "notes": 4
+    },
+    {
+      "source": "seed",
+      "time": 17.35,
+      "frame": 1041,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "seed",
+      "time": 18.2,
+      "frame": 1092,
+      "cue": "new",
+      "notes": 6
+    },
+    {
+      "source": "seed",
+      "time": 18.2,
+      "frame": 1092,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "tension",
+      "time": 23.8,
+      "frame": 1428,
+      "cue": "conflict",
+      "notes": 5
+    },
+    {
+      "source": "tension",
+      "time": 26.46667,
+      "frame": 1588,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "cascade",
+      "time": 28.61667,
+      "frame": 1717,
+      "cue": "start",
+      "notes": 15
+    },
+    {
+      "source": "cascade",
+      "time": 29.66667,
+      "frame": 1780,
+      "cue": "pulse",
+      "notes": 2
+    },
+    {
+      "source": "cascade",
+      "time": 30.08333,
+      "frame": 1805,
+      "cue": "bloom",
+      "notes": 13
+    },
+    {
+      "source": "cascade",
+      "time": 32.76667,
+      "frame": 1966,
+      "cue": "pulse",
+      "notes": 2
+    },
+    {
+      "source": "cascade",
+      "time": 33.18333,
+      "frame": 1991,
+      "cue": "bloom",
+      "notes": 13
+    },
+    {
+      "source": "cascade",
+      "time": 35.86667,
+      "frame": 2152,
+      "cue": "pulse",
+      "notes": 2
+    },
+    {
+      "source": "cascade",
+      "time": 36.28333,
+      "frame": 2177,
+      "cue": "bloom",
+      "notes": 13
+    },
+    {
+      "source": "cascade",
+      "time": 37.91667,
+      "frame": 2275,
+      "cue": "done",
+      "notes": 18
+    },
+    {
+      "source": "cascade",
+      "time": 39.01667,
+      "frame": 2341,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "time",
+      "time": 40.73333,
+      "frame": 2444,
+      "cue": "rewind",
+      "notes": 6
+    },
+    {
+      "source": "time",
+      "time": 41.4,
+      "frame": 2484,
+      "cue": "forward",
+      "notes": 6
+    },
+    {
+      "source": "time",
+      "time": 42.4,
+      "frame": 2544,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "time",
+      "time": 43.08333,
+      "frame": 2585,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "time",
+      "time": 43.86667,
+      "frame": 2632,
+      "cue": "rewind",
+      "notes": 6
+    },
+    {
+      "source": "time",
+      "time": 43.96667,
+      "frame": 2638,
+      "cue": "rewind",
+      "notes": 6
+    },
+    {
+      "source": "time",
+      "time": 44.03333,
+      "frame": 2642,
+      "cue": "rewind",
+      "notes": 6
+    },
+    {
+      "source": "time",
+      "time": 44.11667,
+      "frame": 2647,
+      "cue": "rewind",
+      "notes": 6
+    },
+    {
+      "source": "time",
+      "time": 44.2,
+      "frame": 2652,
+      "cue": "rewind",
+      "notes": 6
+    },
+    {
+      "source": "time",
+      "time": 45.15,
+      "frame": 2709,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "time",
+      "time": 46.35,
+      "frame": 2781,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "time",
+      "time": 47.0,
+      "frame": 2820,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "time",
+      "time": 47.65,
+      "frame": 2859,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "time",
+      "time": 48.3,
+      "frame": 2898,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "time",
+      "time": 48.95,
+      "frame": 2937,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "time",
+      "time": 49.6,
+      "frame": 2976,
+      "cue": "done",
+      "notes": 18
+    },
+    {
+      "source": "exchange",
+      "time": 50.71667,
+      "frame": 3043,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "exchange",
+      "time": 51.66667,
+      "frame": 3100,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "exchange",
+      "time": 53.05,
+      "frame": 3183,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "exchange",
+      "time": 53.91667,
+      "frame": 3235,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "exchange",
+      "time": 54.0,
+      "frame": 3240,
+      "cue": "done",
+      "notes": 18
+    },
+    {
+      "source": "scale",
+      "time": 60.53333,
+      "frame": 3632,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "wide",
+      "time": 66.73333,
+      "frame": 4004,
+      "cue": "focus",
+      "notes": 3
+    },
+    {
+      "source": "wide",
+      "time": 70.88333,
+      "frame": 4253,
+      "cue": "touch",
+      "notes": 1
+    },
+    {
+      "source": "phone",
+      "time": 66.66667,
+      "frame": 4000,
+      "cue": "focus",
+      "notes": 3
+    }
+  ]
+}

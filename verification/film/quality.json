@@ -1,0 +1,185 @@
+{
+  "filename": "showcase.mp4",
+  "sha256": "4e59337111bf9c53efc2c886cb2b2826ebb94e5ab95997683a5047d083361062",
+  "bytes": 55455211,
+  "duration": 76.0,
+  "video": {
+    "codec": "h264",
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": "60/1",
+    "frameCount": 4560,
+    "pixelFormat": "yuv420p",
+    "firstFrameSeconds": 0.0,
+    "lastFrameSeconds": 75.98333333333333,
+    "exact60HzPresentationTimes": true,
+    "monotonicDecodeTimes": true,
+    "capturedFramesIncludingTransitionsAndMobile": 5052
+  },
+  "reviewTimesSeconds": [
+    0.0,
+    0.6167,
+    1.8833,
+    3.5667,
+    4.55,
+    5.6833,
+    6.9,
+    8.6833,
+    10.1167,
+    11.5833,
+    13.0333,
+    14.4167,
+    15.5333,
+    17.2167,
+    18.5833,
+    19.8,
+    21.6333,
+    22.4833,
+    23.5,
+    24.9167,
+    26.8,
+    28.5833,
+    29.3833,
+    30.3,
+    31.7333,
+    33.4,
+    34.6833,
+    36.5,
+    37.5,
+    38.5167,
+    39.6667,
+    41.2667,
+    42.7833,
+    44.25,
+    45.7,
+    47.35,
+    49.1167,
+    50.8833,
+    51.8833,
+    53.5167,
+    55.1667,
+    56.6167,
+    57.8667,
+    59.1167,
+    60.8667,
+    61.7333,
+    62.4833,
+    64.0167,
+    65.7333,
+    66.6167,
+    67.7833,
+    68.9667,
+    69.5833,
+    70.7333,
+    71.5333,
+    72.5833,
+    73.6167,
+    74.3333,
+    75.6833,
+    75.9833
+  ],
+  "visualAudit": {
+    "fullyDecoded": 4560,
+    "blackIntervals": [],
+    "freezeCandidates": [],
+    "longestEqualLumaChecksumRunFrames": 4,
+    "checksumResolution": [
+      320,
+      180
+    ],
+    "reviewFrames": 60,
+    "blackCriteria": "98% dark pixels at threshold 0.045 for >=16 ms",
+    "freezeCriteria": "FFmpeg freezedetect -90 dB, 0.75 s"
+  },
+  "audio": {
+    "codec": "aac",
+    "startSeconds": 0.0,
+    "duration": 76.0,
+    "rate": "48000",
+    "channels": 2,
+    "loudnessLUFS": -16.7,
+    "truePeakDb": -1.6,
+    "quietestHalfSecondRmsDb": -54.902,
+    "cueCount": 44,
+    "crossCorrelationVsEventMaster": [
+      {
+        "atSeconds": 0.48,
+        "lagSamples": 0,
+        "correlation": 0.99984
+      },
+      {
+        "atSeconds": 8.6,
+        "lagSamples": 0,
+        "correlation": 0.99992
+      },
+      {
+        "atSeconds": 18.19,
+        "lagSamples": 0,
+        "correlation": 0.99994
+      },
+      {
+        "atSeconds": 23.74,
+        "lagSamples": 0,
+        "correlation": 0.99969
+      },
+      {
+        "atSeconds": 30.3033,
+        "lagSamples": 0,
+        "correlation": 0.99992
+      },
+      {
+        "atSeconds": 33.4033,
+        "lagSamples": 0,
+        "correlation": 0.99985
+      },
+      {
+        "atSeconds": 36.5033,
+        "lagSamples": 0,
+        "correlation": 0.99984
+      },
+      {
+        "atSeconds": 41.38,
+        "lagSamples": 0,
+        "correlation": 0.99987
+      },
+      {
+        "atSeconds": 48.6,
+        "lagSamples": 0,
+        "correlation": 0.99997
+      },
+      {
+        "atSeconds": 53.96,
+        "lagSamples": 0,
+        "correlation": 0.99996
+      },
+      {
+        "atSeconds": 61.9,
+        "lagSamples": 0,
+        "correlation": 0.99996
+      },
+      {
+        "atSeconds": 64.55,
+        "lagSamples": 0,
+        "correlation": 0.99992
+      },
+      {
+        "atSeconds": 67.15,
+        "lagSamples": 0,
+        "correlation": 0.99998
+      },
+      {
+        "atSeconds": 71.4,
+        "lagSamples": 0,
+        "correlation": 0.99997
+      },
+      {
+        "atSeconds": 74.3,
+        "lagSamples": 0,
+        "correlation": 1.0
+      }
+    ]
+  },
+  "offlineBuildSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d"
+}

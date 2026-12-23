@@ -1,0 +1,344 @@
+{
+  "unit": "8-bit grayscale levels, decoded at the presentation size inside each content rectangle",
+  "method": "Compare final pixels with five source frames centered on the requested local time. Exclude caption overlays, gradients, masks and dissolves.",
+  "samples": [
+    {
+      "source": "orbit",
+      "sourceFrame": 202,
+      "finalFrame": 202,
+      "atSeconds": 3.36667,
+      "cropXYWH": [
+        1136,
+        80,
+        740,
+        910
+      ],
+      "meanAbsoluteLumaError": 0.34079,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        5.42069,
+        3.73199,
+        0.34079,
+        3.81459,
+        5.55339
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "matter",
+      "sourceFrame": 157,
+      "finalFrame": 517,
+      "atSeconds": 8.61667,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.12585,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        0.13913,
+        0.13139,
+        0.12585,
+        0.13238,
+        0.52898
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "seed",
+      "sourceFrame": 303,
+      "finalFrame": 1143,
+      "atSeconds": 19.05,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.25594,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        0.59321,
+        0.45937,
+        0.25594,
+        0.35545,
+        0.61615
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "tension",
+      "sourceFrame": 60,
+      "finalFrame": 1380,
+      "atSeconds": 23.0,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.42733,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        5.5762,
+        4.06861,
+        0.42733,
+        3.96707,
+        5.37312
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "cascade",
+      "sourceFrame": 137,
+      "finalFrame": 1817,
+      "atSeconds": 30.28333,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.19478,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        0.98321,
+        0.8121,
+        0.19478,
+        0.80603,
+        0.97046
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "cascade",
+      "sourceFrame": 323,
+      "finalFrame": 2003,
+      "atSeconds": 33.38333,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.31288,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        1.1166,
+        0.9735,
+        0.31288,
+        0.85013,
+        0.9619
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "cascade",
+      "sourceFrame": 509,
+      "finalFrame": 2189,
+      "atSeconds": 36.48333,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.19309,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        0.89863,
+        0.80374,
+        0.19309,
+        0.61813,
+        0.71181
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "time",
+      "sourceFrame": 241,
+      "finalFrame": 2641,
+      "atSeconds": 44.01667,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.10389,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        0.22594,
+        0.12764,
+        0.10389,
+        0.14308,
+        0.78107
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "exchange",
+      "sourceFrame": 95,
+      "finalFrame": 3095,
+      "atSeconds": 51.58333,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.23626,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        0.25614,
+        0.2456,
+        0.23626,
+        0.33471,
+        0.39581
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "scale",
+      "sourceFrame": 143,
+      "finalFrame": 3503,
+      "atSeconds": 58.38333,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 1.01071,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        18.91085,
+        13.12725,
+        1.01071,
+        13.39571,
+        19.23638
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "live",
+      "sourceFrame": 63,
+      "finalFrame": 3783,
+      "atSeconds": 63.05,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.91104,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        4.67909,
+        4.67908,
+        0.91104,
+        2.18632,
+        4.55051
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "live",
+      "sourceFrame": 121,
+      "finalFrame": 3841,
+      "atSeconds": 64.01667,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.34133,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        2.08532,
+        0.35281,
+        0.34133,
+        0.49101,
+        0.51868
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "live",
+      "sourceFrame": 186,
+      "finalFrame": 3906,
+      "atSeconds": 65.1,
+      "cropXYWH": [
+        64,
+        64,
+        1792,
+        720
+      ],
+      "meanAbsoluteLumaError": 0.57301,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        5.02302,
+        0.63997,
+        0.57301,
+        0.57285,
+        5.06826
+      ],
+      "closestOffsetFrames": 1
+    },
+    {
+      "source": "wide",
+      "sourceFrame": 277,
+      "finalFrame": 4237,
+      "atSeconds": 70.61667,
+      "cropXYWH": [
+        100,
+        238,
+        1224,
+        672
+      ],
+      "meanAbsoluteLumaError": 0.57088,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        3.56627,
+        2.41309,
+        0.57088,
+        2.06831,
+        2.90219
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "phone",
+      "sourceFrame": 277,
+      "finalFrame": 4237,
+      "atSeconds": 70.61667,
+      "cropXYWH": [
+        1452,
+        102,
+        372,
+        804
+      ],
+      "meanAbsoluteLumaError": 0.7186,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        2.67145,
+        2.65686,
+        0.7186,
+        2.44941,
+        3.32093
+      ],
+      "closestOffsetFrames": 0
+    },
+    {
+      "source": "outro",
+      "sourceFrame": 62,
+      "finalFrame": 4382,
+      "atSeconds": 73.03333,
+      "cropXYWH": [
+        1136,
+        80,
+        740,
+        910
+      ],
+      "meanAbsoluteLumaError": 0.34277,
+      "errorByFrameOffsetMinus2ToPlus2": [
+        5.51497,
+        3.85551,
+        0.34277,
+        3.6936,
+        5.2299
+      ],
+      "closestOffsetFrames": 0
+    }
+  ],
+  "maxIntendedLumaError": 1.01071,
+  "nearestIntended": 15
+}

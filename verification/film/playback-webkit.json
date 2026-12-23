@@ -1,0 +1,88 @@
+{
+  "engine": "webkit",
+  "mp4SHA256": "4e59337111bf9c53efc2c886cb2b2826ebb94e5ab95997683a5047d083361062",
+  "sourceBytes": 55455211,
+  "probes": [
+    {
+      "target": 0.2,
+      "actual": 0.2,
+      "error": null,
+      "atPause": 0.5147790539990371,
+      "ready": 4,
+      "framesSincePlay": 0
+    },
+    {
+      "target": 17.8,
+      "actual": 17.8,
+      "error": null,
+      "atPause": 18.08622154499927,
+      "ready": 4,
+      "framesSincePlay": 0
+    },
+    {
+      "target": 29.85,
+      "actual": 29.85,
+      "error": null,
+      "atPause": 30.138543893999504,
+      "ready": 4,
+      "framesSincePlay": 0
+    },
+    {
+      "target": 36.06,
+      "actual": 36.06,
+      "error": null,
+      "atPause": 36.3467659260014,
+      "ready": 4,
+      "framesSincePlay": 0
+    },
+    {
+      "target": 45.3,
+      "actual": 45.3,
+      "error": null,
+      "atPause": 45.61106878999673,
+      "ready": 4,
+      "framesSincePlay": 0
+    },
+    {
+      "target": 58.7,
+      "actual": 58.7,
+      "error": null,
+      "atPause": 58.98816651300163,
+      "ready": 4,
+      "framesSincePlay": 0
+    },
+    {
+      "target": 62.4,
+      "actual": 62.4,
+      "error": null,
+      "atPause": 62.68118792799878,
+      "ready": 4,
+      "framesSincePlay": 0
+    },
+    {
+      "target": 67.15,
+      "actual": 67.15,
+      "error": null,
+      "atPause": 67.43344517999857,
+      "ready": 4,
+      "framesSincePlay": 0
+    },
+    {
+      "target": 74.78,
+      "actual": 74.78,
+      "error": null,
+      "atPause": 75.0664028309995,
+      "ready": 4,
+      "framesSincePlay": 0
+    }
+  ],
+  "errors": [],
+  "browser": "26.5",
+  "metadata": {
+    "duration": 76,
+    "width": 1920,
+    "height": 1080,
+    "canPlayType": "probably",
+    "error": null
+  }
+}

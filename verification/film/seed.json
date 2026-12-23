@@ -1,0 +1,266 @@
+{
+  "id": "seed",
+  "htmlSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "source": "png",
+  "frames": 492,
+  "cues": [
+    {
+      "time": 3.35,
+      "cue": "touch",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 840,
+          "end": 510,
+          "life": 0.064,
+          "volume": 0.029,
+          "attack": 0.002,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 4.199999999999999,
+      "cue": "new",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 587.33,
+          "end": 586.15534,
+          "life": 0.62,
+          "volume": 0.048,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1177.59665,
+          "end": 1174.66,
+          "life": 0.2542,
+          "volume": 0.013440000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1767.8633,
+          "end": 1761.9900000000002,
+          "life": 0.1426,
+          "volume": 0.00384,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.072,
+          "hz": 880,
+          "end": 878.24,
+          "life": 0.62,
+          "volume": 0.039,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.072,
+          "hz": 1764.3999999999999,
+          "end": 1760,
+          "life": 0.2542,
+          "volume": 0.010920000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.072,
+          "hz": 2648.7999999999997,
+          "end": 2640,
+          "life": 0.1426,
+          "volume": 0.00312,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 4.199999999999999,
+      "cue": "focus",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 880,
+          "end": 878.24,
+          "life": 0.28,
+          "volume": 0.034,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1764.3999999999999,
+          "end": 1760,
+          "life": 0.1148,
+          "volume": 0.009520000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 2648.7999999999997,
+          "end": 2640,
+          "life": 0.06440000000000001,
+          "volume": 0.00272,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "frame": 33,
+      "doubleClick": {
+        "x": 682,
+        "y": 237
+      }
+    },
+    {
+      "frame": 58,
+      "name": "create at pointer",
+      "state": {
+        "doc": "人机共生研究",
+        "modal": "create",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 21,
+        "revision": 10,
+        "selection": []
+      }
+    },
+    {
+      "frame": 123,
+      "target": "#create-form [name=tags]",
+      "hit": [
+        "",
+        null
+      ],
+      "at": {
+        "x": 720,
+        "y": 401.4375
+      }
+    },
+    {
+      "frame": 197,
+      "target": "dialog [data-act=formColor][data-value=orange]",
+      "hit": [
+        "formColor",
+        "琥珀橙"
+      ],
+      "at": {
+        "x": 843.5,
+        "y": 448.734375
+      }
+    },
+    {
+      "frame": 248,
+      "target": "dialog form [type=submit]",
+      "hit": [
+        "",
+        null
+      ],
+      "at": {
+        "x": 863,
+        "y": 632.28125
+      }
+    },
+    {
+      "frame": 272,
+      "name": "semantic neighbours",
+      "state": {
+        "doc": "人机共生研究",
+        "side": "node",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 22,
+        "edges": 28,
+        "visible": 22,
+        "revision": 11,
+        "selection": [
+          "n-63f64513-99c1-494e-9488-af4e4f2ec12b"
+        ]
+      }
+    },
+    {
+      "frame": 407,
+      "target": "#side button[data-act=\"close\"]",
+      "hit": [
+        "close",
+        "关闭"
+      ],
+      "at": {
+        "x": 1387.5,
+        "y": 120.5
+      }
+    },
+    {
+      "frame": 458,
+      "name": "automatically attracted",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 22,
+        "edges": 28,
+        "visible": 22,
+        "revision": 11,
+        "selection": []
+      }
+    }
+  ],
+  "errors": [],
+  "physicsDelivery": "one worker response per video tick",
+  "browser": "159.0.8154.113",
+  "css": [
+    1440,
+    810
+  ],
+  "deviceScaleFactor": 1.3333333333333333,
+  "pixels": [
+    1920,
+    1080
+  ],
+  "description": "Unmodified offline application, Playwright input, deterministic 60 Hz animation clock. One Chromium compositor capture for each video frame. Runtime metrics captured separately on wall clock."
+}

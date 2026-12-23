@@ -1,0 +1,20 @@
+{
+  "engine": "chrome",
+  "version": "159.0.8154.113",
+  "tests": [
+    "offline file, dynamic 21-node graph and physics worker",
+    "edit title, notes, tags, mass, signed charge, pigment, symbol and pin",
+    "drag, undo/redo, duplicate, delete and restore",
+    "search, cursor-anchored wheel zoom, hand pan and fit",
+    "marquee, create/edit/remove connection and respect suppression",
+    "timeline, seek, playback, pause and return to present",
+    "three-step reaction, pause/resume, provenance, reversible steps",
+    "create notes, automatic contradiction and semantic attraction",
+    "local autosave, complete revision recovery and separate workbooks",
+    "PNG download, JSON round trip and invalid document isolation",
+    "Web Audio, mute, layer switches, dark appearance, physics pause and focus",
+    "2,400-node graph, system panel and search in dense mode",
+    "no page or console errors",
+    "portrait high DPI, touch selection, two-finger pinch, creation and rotation"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "treeSHA256": "22fa2d330d28e79f5b30f6373f7fdfb798fbdee9889ad9257b49ea563180b90c",
+  "method": "Initial positions in the public seeded stress graph. Independent direct 2D sum for each target, including every source except itself. Acceleration field and contact validated separately. No springs or time integration.",
+  "theta": 0.84,
+  "G": 18,
+  "K": 119,
+  "epsilon": 32,
+  "contact": 0.128,
+  "sample": "All targets for N=2400. For larger graphs, 512 targets at the midpoints of equal index ranges.",
+  "results": [
+    {
+      "nodes": 2400,
+      "targets": 2400,
+      "exactPairsForTargets": 5757600,
+      "fieldRmsRelative": 0.048978848314254135,
+      "maxAbsoluteFieldError": 0.029933985649362914,
+      "contactPairsForTargets": 1300,
+      "maxAbsoluteContactError": 1.6011864169946886e-15,
+      "fullRmsRelative": 0.004713131716750967,
+      "directAllTargets": 5757600,
+      "fieldVisits": 138163,
+      "visitsWithContact": 140652,
+      "cells": 6793,
+      "depth": 12
+    },
+    {
+      "nodes": 5000,
+      "targets": 512,
+      "exactPairsForTargets": 2559488,
+      "fieldRmsRelative": 0.05397379886880157,
+      "maxAbsoluteFieldError": 0.049941463358083846,
+      "contactPairsForTargets": 362,
+      "maxAbsoluteContactError": 6.661338147750939e-16,
+      "fullRmsRelative": 0.005070271015755042,
+      "directAllTargets": 24995000,
+      "fieldVisits": 322990,
+      "visitsWithContact": 328039,
+      "cells": 13725,
+      "depth": 12
+    },
+    {
+      "nodes": 10000,
+      "targets": 512,
+      "exactPairsForTargets": 5119488,
+      "fieldRmsRelative": 0.0542469964577896,
+      "maxAbsoluteFieldError": 0.0536484923343336,
+      "contactPairsForTargets": 366,
+      "maxAbsoluteContactError": 6.280369834735101e-16,
+      "fullRmsRelative": 0.005607923866564565,
+      "directAllTargets": 99990000,
+      "fieldVisits": 718921,
+      "visitsWithContact": 729778,
+      "cells": 28393,
+      "depth": 14
+    },
+    {
+      "nodes": 20000,
+      "targets": 512,
+      "exactPairsForTargets": 10239488,
+      "fieldRmsRelative": 0.05508690128619645,
+      "maxAbsoluteFieldError": 0.0375612734066942,
+      "contactPairsForTargets": 435,
+      "maxAbsoluteContactError": 9.485749680535094e-16,
+      "fullRmsRelative": 0.005406835110371308,
+      "directAllTargets": 399980000,
+      "fieldVisits": 1584491,
+      "visitsWithContact": 1604609,
+      "cells": 57049,
+      "depth": 16
+    }
+  ]
+}

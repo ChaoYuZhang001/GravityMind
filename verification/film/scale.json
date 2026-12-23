@@ -1,0 +1,165 @@
+{
+  "id": "scale",
+  "htmlSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "source": "png",
+  "frames": 372,
+  "cues": [
+    {
+      "time": 4.533333333333337,
+      "cue": "touch",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 840,
+          "end": 510,
+          "life": 0.064,
+          "volume": 0.029,
+          "attack": 0.002,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "frame": 98,
+      "target": "#corner button[data-act=\"layers\"]",
+      "hit": [
+        "layers",
+        "图层与显示"
+      ],
+      "at": {
+        "x": 1370,
+        "y": 104.5
+      }
+    },
+    {
+      "frame": 129,
+      "target": "#popover [data-key=dark]",
+      "hit": [
+        "toggle",
+        null
+      ],
+      "at": {
+        "x": 1310.0000610351562,
+        "y": 396.7996826171875
+      }
+    },
+    {
+      "frame": 165,
+      "target": "#top button[data-act=\"file\"]",
+      "hit": [
+        "file",
+        "画布菜单"
+      ],
+      "at": {
+        "x": 275.921875,
+        "y": 33.5
+      }
+    },
+    {
+      "frame": 197,
+      "target": "#popover button[data-act=\"samples\"]",
+      "hit": [
+        "samples",
+        null
+      ],
+      "at": {
+        "x": 315.46874237060547,
+        "y": 381.8046417236328
+      }
+    },
+    {
+      "frame": 238,
+      "target": "dialog [data-act=stress][data-value=\"2400\"]",
+      "hit": [
+        "stress",
+        null
+      ],
+      "at": {
+        "x": 587.6640625,
+        "y": 563.40625
+      }
+    },
+    {
+      "frame": 0,
+      "name": "inside the main cluster",
+      "state": {
+        "doc": "星系实验 · 2400 节点",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 2400,
+        "edges": 2886,
+        "visible": 554,
+        "revision": 1,
+        "selection": []
+      }
+    },
+    {
+      "frame": 273,
+      "name": "wide galaxy",
+      "state": {
+        "doc": "星系实验 · 2400 节点",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 2400,
+        "edges": 2886,
+        "visible": 2400,
+        "revision": 1,
+        "selection": []
+      }
+    },
+    {
+      "frame": 335,
+      "name": "all 2400 in view",
+      "state": {
+        "doc": "星系实验 · 2400 节点",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 2400,
+        "edges": 2886,
+        "visible": 2400,
+        "revision": 1,
+        "selection": []
+      }
+    }
+  ],
+  "errors": [],
+  "physicsDelivery": "wall clock",
+  "browser": "159.0.8154.113",
+  "css": [
+    1440,
+    810
+  ],
+  "deviceScaleFactor": 1.3333333333333333,
+  "pixels": [
+    1920,
+    1080
+  ],
+  "description": "Unmodified offline application, Playwright input, deterministic 60 Hz animation clock. One Chromium compositor capture for each video frame. Runtime metrics captured separately on wall clock."
+}

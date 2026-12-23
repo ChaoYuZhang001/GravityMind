@@ -1,0 +1,259 @@
+{
+  "id": "matter",
+  "htmlSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "source": "png",
+  "frames": 492,
+  "cues": [
+    {
+      "time": 0.7500000000000004,
+      "cue": "focus",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 659.26,
+          "end": 657.94148,
+          "life": 0.28,
+          "volume": 0.034,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1321.8163,
+          "end": 1318.52,
+          "life": 0.1148,
+          "volume": 0.009520000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1984.3726,
+          "end": 1977.78,
+          "life": 0.06440000000000001,
+          "volume": 0.00272,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 2.6333333333333346,
+      "cue": "touch",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 840,
+          "end": 510,
+          "life": 0.064,
+          "volume": 0.029,
+          "attack": 0.002,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 3.9833333333333343,
+      "cue": "touch",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 840,
+          "end": 510,
+          "life": 0.064,
+          "volume": 0.029,
+          "attack": 0.002,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 6.716666666666666,
+      "cue": "drop",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 364,
+          "end": 172,
+          "life": 0.12,
+          "volume": 0.052,
+          "attack": 0.008,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.018,
+          "hz": 587.33,
+          "end": 586.15534,
+          "life": 0.18,
+          "volume": 0.018,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.018,
+          "hz": 1177.59665,
+          "end": 1174.66,
+          "life": 0.07379999999999999,
+          "volume": 0.00504,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.018,
+          "hz": 1767.8633,
+          "end": 1761.9900000000002,
+          "life": 0.0414,
+          "volume": 0.0014399999999999999,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "frame": 41,
+      "target": "@mind",
+      "hit": [
+        "field",
+        null
+      ],
+      "at": {
+        "x": 459.8544261818054,
+        "y": 286.02145301974934
+      }
+    },
+    {
+      "frame": 66,
+      "name": "inspect idea",
+      "state": {
+        "doc": "人机共生研究",
+        "side": "node",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 21,
+        "revision": 10,
+        "selection": [
+          "mind"
+        ]
+      }
+    },
+    {
+      "frame": 66,
+      "control": "mass",
+      "aim": 11.5,
+      "start": {
+        "x": 1284.3478260869565,
+        "y": 449.359375
+      },
+      "end": {
+        "x": 1378.2608695652175,
+        "y": 449.359375
+      }
+    },
+    {
+      "frame": 169,
+      "control": "charge",
+      "aim": -3.2,
+      "start": {
+        "x": 1298.2,
+        "y": 507.859375
+      },
+      "end": {
+        "x": 1168.6,
+        "y": 507.859375
+      }
+    },
+    {
+      "frame": 250,
+      "name": "change both physical properties",
+      "state": {
+        "doc": "人机共生研究",
+        "side": "node",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 21,
+        "revision": 12,
+        "selection": [
+          "mind"
+        ]
+      }
+    },
+    {
+      "frame": 283,
+      "target": "#side button[data-act=\"close\"]",
+      "hit": [
+        "close",
+        "关闭"
+      ],
+      "at": {
+        "x": 1387.5,
+        "y": 120.5
+      }
+    },
+    {
+      "frame": 451,
+      "name": "pull a connected satellite",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 21,
+        "edges": 24,
+        "visible": 21,
+        "revision": 13,
+        "selection": []
+      }
+    }
+  ],
+  "errors": [],
+  "physicsDelivery": "wall clock",
+  "browser": "159.0.8154.113",
+  "css": [
+    1440,
+    810
+  ],
+  "deviceScaleFactor": 1.3333333333333333,
+  "pixels": [
+    1920,
+    1080
+  ],
+  "description": "Unmodified offline application, Playwright input, deterministic 60 Hz animation clock. One Chromium compositor capture for each video frame. Runtime metrics captured separately on wall clock."
+}

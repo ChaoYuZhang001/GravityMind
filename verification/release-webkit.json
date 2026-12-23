@@ -1,0 +1,42 @@
+{
+  "engine": "webkit",
+  "browser": "26.5",
+  "htmlSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "htmlBytes": 231329,
+  "network": "WebKit with a local rejecting network proxy, request counting enabled",
+  "httpRequests": 0,
+  "samples": [
+    {
+      "file": "galaxy-2400.gravitymind.json",
+      "nodes": 2400,
+      "edges": 2886,
+      "visible": 2400,
+      "renderer": "WebGL 2"
+    },
+    {
+      "file": "human-ai.gravitymind.json",
+      "nodes": 21,
+      "edges": 24,
+      "visible": 21,
+      "renderer": "Canvas 2D"
+    },
+    {
+      "file": "minimal.gravitymind.json",
+      "nodes": 3,
+      "edges": 3,
+      "visible": 3,
+      "renderer": "Canvas 2D"
+    },
+    {
+      "file": "neighborhood.gravitymind.json",
+      "nodes": 10,
+      "edges": 14,
+      "visible": 10,
+      "renderer": "Canvas 2D"
+    }
+  ],
+  "errors": [],
+  "libraryCount": 5,
+  "editedAndRestored": true,
+  "proxyHits": 0
+}

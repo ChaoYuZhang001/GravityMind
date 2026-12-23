@@ -1,0 +1,610 @@
+{
+  "format": "gravitymind",
+  "version": 1,
+  "name": "人机共生研究",
+  "nodes": [
+    {
+      "id": "core",
+      "body": "如何让智能系统扩展人的能力，同时让人保留判断与选择的空间？",
+      "tags": [
+        "人工智能",
+        "人机协作"
+      ],
+      "mass": 12,
+      "charge": 2.2,
+      "color": "blue",
+      "glyph": "orbit",
+      "pinned": false,
+      "title": "人机共生",
+      "x": -8,
+      "y": -6
+    },
+    {
+      "id": "mind",
+      "body": "将机器作为认知的延伸，让人可以把精力留给理解、取舍与创造。",
+      "tags": [
+        "认知",
+        "人机协作"
+      ],
+      "mass": 7.5,
+      "charge": 1.6,
+      "color": "purple",
+      "glyph": "brain",
+      "pinned": false,
+      "title": "认知增强",
+      "x": -285,
+      "y": -142
+    },
+    {
+      "id": "memory",
+      "body": "保存经历与上下文，在相关情境中唤回关键信息。",
+      "tags": [
+        "记忆",
+        "认知"
+      ],
+      "mass": 2.9,
+      "charge": 1.6,
+      "color": "purple",
+      "glyph": "none",
+      "pinned": false,
+      "title": "记忆延展",
+      "x": -474,
+      "y": -192
+    },
+    {
+      "id": "search",
+      "body": "通过问题定位资料，再回到原文核对依据。",
+      "tags": [
+        "知识",
+        "认知"
+      ],
+      "mass": 1.95,
+      "charge": 1.6,
+      "color": "purple",
+      "glyph": "none",
+      "pinned": false,
+      "title": "知识检索",
+      "x": -325,
+      "y": -265
+    },
+    {
+      "id": "focus",
+      "body": "让系统帮助筛选干扰，同时把过滤规则交还给使用者。",
+      "tags": [
+        "认知",
+        "注意力"
+      ],
+      "mass": 2.3,
+      "charge": 1.6,
+      "color": "purple",
+      "glyph": "none",
+      "pinned": false,
+      "title": "注意力分配",
+      "x": -144,
+      "y": -220
+    },
+    {
+      "id": "support",
+      "body": "呈现备选方案和不确定性，由使用者做出判断。",
+      "tags": [
+        "认知",
+        "选择"
+      ],
+      "mass": 2.15,
+      "charge": 1.6,
+      "color": "purple",
+      "glyph": "none",
+      "pinned": false,
+      "title": "辅助判断",
+      "x": -439,
+      "y": -36
+    },
+    {
+      "id": "create",
+      "body": "创作者设定方向，模型扩展候选空间，双方在反馈中迭代。",
+      "tags": [
+        "人机协作",
+        "创意"
+      ],
+      "mass": 7.1,
+      "charge": 1.4,
+      "color": "teal",
+      "glyph": "spark",
+      "pinned": false,
+      "title": "协同创作",
+      "x": -271,
+      "y": 140
+    },
+    {
+      "id": "inspire",
+      "body": "把随时出现的短句与图像线索收进同一张画布。",
+      "tags": [
+        "创意",
+        "灵感"
+      ],
+      "mass": 2.75,
+      "charge": 1.6,
+      "color": "teal",
+      "glyph": "none",
+      "pinned": false,
+      "title": "灵感捕捉",
+      "x": -512,
+      "y": 94
+    },
+    {
+      "id": "media",
+      "body": "用文字、声音和图像交叉表达同一个想法。",
+      "tags": [
+        "创意",
+        "内容"
+      ],
+      "mass": 2.45,
+      "charge": 1.6,
+      "color": "teal",
+      "glyph": "none",
+      "pinned": false,
+      "title": "多模态表达",
+      "x": -416,
+      "y": 251
+    },
+    {
+      "id": "style",
+      "body": "在保留创作意图的前提下，探索多种表达风格。",
+      "tags": [
+        "创意",
+        "表达"
+      ],
+      "mass": 1.9,
+      "charge": 1.6,
+      "color": "teal",
+      "glyph": "none",
+      "pinned": false,
+      "title": "风格迁移",
+      "x": -211,
+      "y": 262
+    },
+    {
+      "id": "feedback",
+      "body": "创作者的每次选择都为下一轮候选提供新的条件。",
+      "tags": [
+        "创意",
+        "反馈"
+      ],
+      "mass": 2.25,
+      "charge": 1.6,
+      "color": "teal",
+      "glyph": "none",
+      "pinned": false,
+      "title": "反馈循环",
+      "x": -104,
+      "y": 161
+    },
+    {
+      "id": "agent",
+      "body": "让智能体在目标明确、边界清楚的任务中独立规划并执行。",
+      "tags": [
+        "自动化",
+        "人工智能"
+      ],
+      "mass": 7.8,
+      "charge": 2.8,
+      "color": "orange",
+      "glyph": "cpu",
+      "pinned": false,
+      "title": "自主决策",
+      "x": 260,
+      "y": -147
+    },
+    {
+      "id": "sense",
+      "body": "持续收集与目标相关的状态，标注感知的不确定性。",
+      "tags": [
+        "感知",
+        "人工智能"
+      ],
+      "mass": 2.3,
+      "charge": 1.6,
+      "color": "orange",
+      "glyph": "none",
+      "pinned": false,
+      "title": "环境感知",
+      "x": 108,
+      "y": -231
+    },
+    {
+      "id": "plan",
+      "body": "从可衡量的目标出发，拆解出可以逐步验证的行动。",
+      "tags": [
+        "自动化",
+        "规划"
+      ],
+      "mass": 2.1,
+      "charge": 1.6,
+      "color": "orange",
+      "glyph": "none",
+      "pinned": false,
+      "title": "目标规划",
+      "x": 292,
+      "y": -273
+    },
+    {
+      "id": "learn",
+      "body": "从历史结果中更新策略，同时保留对旧版本的评估。",
+      "tags": [
+        "人工智能",
+        "学习"
+      ],
+      "mass": 2.65,
+      "charge": 1.6,
+      "color": "orange",
+      "glyph": "none",
+      "pinned": false,
+      "title": "自主学习",
+      "x": 468,
+      "y": -203
+    },
+    {
+      "id": "auto",
+      "body": "在明确授权范围内执行操作并记录行动轨迹。",
+      "tags": [
+        "自动化",
+        "执行"
+      ],
+      "mass": 2.1,
+      "charge": 1.6,
+      "color": "orange",
+      "glyph": "none",
+      "pinned": false,
+      "title": "自动执行",
+      "x": 487,
+      "y": -51
+    },
+    {
+      "id": "human",
+      "body": "让人保留高风险决策的审核权，确保系统可以被理解、纠正和停止。",
+      "tags": [
+        "监督",
+        "人工智能"
+      ],
+      "mass": 7.25,
+      "charge": 2.5,
+      "color": "rose",
+      "glyph": "shield",
+      "pinned": false,
+      "title": "人类监督",
+      "x": 284,
+      "y": 130
+    },
+    {
+      "id": "review",
+      "body": "在需要人工裁量的环节，暂停执行并说明待审核的依据。",
+      "tags": [
+        "监督",
+        "审核"
+      ],
+      "mass": 2.5,
+      "charge": 1.6,
+      "color": "rose",
+      "glyph": "none",
+      "pinned": false,
+      "title": "人工审核",
+      "x": 498,
+      "y": 89
+    },
+    {
+      "id": "owner",
+      "body": "明确谁提出目标、谁批准方案、谁对结果负责。",
+      "tags": [
+        "监督",
+        "责任"
+      ],
+      "mass": 2.1,
+      "charge": 1.6,
+      "color": "rose",
+      "glyph": "none",
+      "pinned": false,
+      "title": "责任归属",
+      "x": 429,
+      "y": 241
+    },
+    {
+      "id": "ethics",
+      "body": "为不应自动执行的行为设定边界，提供退出和复核机制。",
+      "tags": [
+        "监督",
+        "伦理"
+      ],
+      "mass": 2.65,
+      "charge": 1.6,
+      "color": "rose",
+      "glyph": "none",
+      "pinned": false,
+      "title": "伦理边界",
+      "x": 230,
+      "y": 265
+    },
+    {
+      "id": "align",
+      "body": "把使用者的偏好和不可越过的约束写入目标。",
+      "tags": [
+        "人机协作",
+        "伦理"
+      ],
+      "mass": 1.9,
+      "charge": 1.6,
+      "color": "rose",
+      "glyph": "none",
+      "pinned": false,
+      "title": "价值对齐",
+      "x": 101,
+      "y": 187
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-core-mind",
+      "from": "core",
+      "to": "mind",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「认知增强」延伸了「人机共生」的研究方向",
+      "bend": -0.14,
+      "rest": 308.59
+    },
+    {
+      "id": "e-mind-memory",
+      "from": "mind",
+      "to": "memory",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「记忆延展」延伸了「认知增强」的研究方向",
+      "bend": -0.12,
+      "rest": 195.5
+    },
+    {
+      "id": "e-mind-search",
+      "from": "mind",
+      "to": "search",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「知识检索」延伸了「认知增强」的研究方向",
+      "bend": 0.13,
+      "rest": 129.34
+    },
+    {
+      "id": "e-mind-focus",
+      "from": "mind",
+      "to": "focus",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「注意力分配」延伸了「认知增强」的研究方向",
+      "bend": -0.1,
+      "rest": 161.14
+    },
+    {
+      "id": "e-mind-support",
+      "from": "mind",
+      "to": "support",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「辅助判断」延伸了「认知增强」的研究方向",
+      "bend": 0.16,
+      "rest": 186.95
+    },
+    {
+      "id": "e-core-create",
+      "from": "core",
+      "to": "create",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「协同创作」延伸了「人机共生」的研究方向",
+      "bend": 0.13,
+      "rest": 300.81
+    },
+    {
+      "id": "e-create-inspire",
+      "from": "create",
+      "to": "inspire",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「灵感捕捉」延伸了「协同创作」的研究方向",
+      "bend": 0.11,
+      "rest": 245.35
+    },
+    {
+      "id": "e-create-media",
+      "from": "create",
+      "to": "media",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「多模态表达」延伸了「协同创作」的研究方向",
+      "bend": 0.15,
+      "rest": 182.61
+    },
+    {
+      "id": "e-create-style",
+      "from": "create",
+      "to": "style",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「风格迁移」延伸了「协同创作」的研究方向",
+      "bend": -0.1,
+      "rest": 135.96
+    },
+    {
+      "id": "e-create-feedback",
+      "from": "create",
+      "to": "feedback",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「反馈循环」延伸了「协同创作」的研究方向",
+      "bend": -0.19,
+      "rest": 168.32
+    },
+    {
+      "id": "e-support-inspire",
+      "from": "support",
+      "to": "inspire",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.43,
+      "reason": "辅助判断也能帮助创作者筛选灵感",
+      "bend": -0.15,
+      "rest": 149.09
+    },
+    {
+      "id": "e-core-agent",
+      "from": "core",
+      "to": "agent",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「自主决策」延伸了「人机共生」的研究方向",
+      "bend": 0.14,
+      "rest": 302.83
+    },
+    {
+      "id": "e-agent-sense",
+      "from": "agent",
+      "to": "sense",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「环境感知」延伸了「自主决策」的研究方向",
+      "bend": 0.08,
+      "rest": 173.67
+    },
+    {
+      "id": "e-agent-plan",
+      "from": "agent",
+      "to": "plan",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「目标规划」延伸了「自主决策」的研究方向",
+      "bend": -0.17,
+      "rest": 130
+    },
+    {
+      "id": "e-agent-learn",
+      "from": "agent",
+      "to": "learn",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「自主学习」延伸了「自主决策」的研究方向",
+      "bend": -0.12,
+      "rest": 215.41
+    },
+    {
+      "id": "e-agent-auto",
+      "from": "agent",
+      "to": "auto",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「自动执行」延伸了「自主决策」的研究方向",
+      "bend": 0.1,
+      "rest": 246.47
+    },
+    {
+      "id": "e-focus-sense",
+      "from": "focus",
+      "to": "sense",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.4,
+      "reason": "注意力与感知共同影响信息筛选",
+      "bend": -0.24,
+      "rest": 252.24
+    },
+    {
+      "id": "e-core-human",
+      "from": "core",
+      "to": "human",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「人类监督」延伸了「人机共生」的研究方向",
+      "bend": -0.11,
+      "rest": 322.12
+    },
+    {
+      "id": "e-human-review",
+      "from": "human",
+      "to": "review",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「人工审核」延伸了「人类监督」的研究方向",
+      "bend": -0.15,
+      "rest": 217.89
+    },
+    {
+      "id": "e-human-owner",
+      "from": "human",
+      "to": "owner",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「责任归属」延伸了「人类监督」的研究方向",
+      "bend": 0.09,
+      "rest": 182.61
+    },
+    {
+      "id": "e-human-ethics",
+      "from": "human",
+      "to": "ethics",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「伦理边界」延伸了「人类监督」的研究方向",
+      "bend": -0.13,
+      "rest": 145.4
+    },
+    {
+      "id": "e-human-align",
+      "from": "human",
+      "to": "align",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.8,
+      "reason": "「价值对齐」延伸了「人类监督」的研究方向",
+      "bend": 0.09,
+      "rest": 191.67
+    },
+    {
+      "id": "e-feedback-align",
+      "from": "feedback",
+      "to": "align",
+      "kind": "attract",
+      "source": "manual",
+      "strength": 0.48,
+      "reason": "持续反馈有助于发现目标和实际偏好的偏差",
+      "bend": 0.22,
+      "rest": 206.64
+    },
+    {
+      "id": "e-agent-human",
+      "from": "agent",
+      "to": "human",
+      "kind": "conflict",
+      "source": "semantic",
+      "strength": 1,
+      "reason": "自主决策倾向减少审批，人类监督要求保留干预权。两者在决策权限上存在张力。",
+      "bend": -0.17,
+      "rest": 278.04
+    }
+  ],
+  "exclusions": []
+}

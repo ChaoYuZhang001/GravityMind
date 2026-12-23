@@ -1,0 +1,1096 @@
+{
+  "id": "time",
+  "htmlSHA256": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "source": "png",
+  "frames": 612,
+  "cues": [
+    {
+      "time": 0.7333333333333343,
+      "cue": "rewind",
+      "notes": [
+        {
+          "at": 0.005,
+          "hz": 659,
+          "end": 657.682,
+          "life": 0.16,
+          "volume": 0.026,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1321.2949999999998,
+          "end": 1318,
+          "life": 0.06559999999999999,
+          "volume": 0.00728,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1983.59,
+          "end": 1977,
+          "life": 0.0368,
+          "volume": 0.00208,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 440,
+          "end": 439.12,
+          "life": 0.22,
+          "volume": 0.032,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 882.1999999999999,
+          "end": 880,
+          "life": 0.09019999999999999,
+          "volume": 0.008960000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 1324.3999999999999,
+          "end": 1320,
+          "life": 0.0506,
+          "volume": 0.00256,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 1.3999999999999986,
+      "cue": "forward",
+      "notes": [
+        {
+          "at": 0.005,
+          "hz": 440,
+          "end": 439.12,
+          "life": 0.16,
+          "volume": 0.026,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 882.1999999999999,
+          "end": 880,
+          "life": 0.06559999999999999,
+          "volume": 0.00728,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1324.3999999999999,
+          "end": 1320,
+          "life": 0.0368,
+          "volume": 0.00208,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 659,
+          "end": 657.682,
+          "life": 0.22,
+          "volume": 0.032,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 1321.2949999999998,
+          "end": 1318,
+          "life": 0.09019999999999999,
+          "volume": 0.008960000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 1983.59,
+          "end": 1977,
+          "life": 0.0506,
+          "volume": 0.00256,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 2.3999999999999986,
+      "cue": "touch",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 840,
+          "end": 510,
+          "life": 0.064,
+          "volume": 0.029,
+          "attack": 0.002,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 3.083333333333332,
+      "cue": "touch",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 840,
+          "end": 510,
+          "life": 0.064,
+          "volume": 0.029,
+          "attack": 0.002,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 3.866666666666667,
+      "cue": "rewind",
+      "notes": [
+        {
+          "at": 0.005,
+          "hz": 659,
+          "end": 657.682,
+          "life": 0.16,
+          "volume": 0.026,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1321.2949999999998,
+          "end": 1318,
+          "life": 0.06559999999999999,
+          "volume": 0.00728,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1983.59,
+          "end": 1977,
+          "life": 0.0368,
+          "volume": 0.00208,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 440,
+          "end": 439.12,
+          "life": 0.22,
+          "volume": 0.032,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 882.1999999999999,
+          "end": 880,
+          "life": 0.09019999999999999,
+          "volume": 0.008960000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 1324.3999999999999,
+          "end": 1320,
+          "life": 0.0506,
+          "volume": 0.00256,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 3.9666666666666686,
+      "cue": "rewind",
+      "notes": [
+        {
+          "at": 0.005,
+          "hz": 659,
+          "end": 657.682,
+          "life": 0.16,
+          "volume": 0.026,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1321.2949999999998,
+          "end": 1318,
+          "life": 0.06559999999999999,
+          "volume": 0.00728,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1983.59,
+          "end": 1977,
+          "life": 0.0368,
+          "volume": 0.00208,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 440,
+          "end": 439.12,
+          "life": 0.22,
+          "volume": 0.032,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 882.1999999999999,
+          "end": 880,
+          "life": 0.09019999999999999,
+          "volume": 0.008960000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 1324.3999999999999,
+          "end": 1320,
+          "life": 0.0506,
+          "volume": 0.00256,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 4.033333333333331,
+      "cue": "rewind",
+      "notes": [
+        {
+          "at": 0.005,
+          "hz": 659,
+          "end": 657.682,
+          "life": 0.16,
+          "volume": 0.026,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1321.2949999999998,
+          "end": 1318,
+          "life": 0.06559999999999999,
+          "volume": 0.00728,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1983.59,
+          "end": 1977,
+          "life": 0.0368,
+          "volume": 0.00208,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 440,
+          "end": 439.12,
+          "life": 0.22,
+          "volume": 0.032,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 882.1999999999999,
+          "end": 880,
+          "life": 0.09019999999999999,
+          "volume": 0.008960000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 1324.3999999999999,
+          "end": 1320,
+          "life": 0.0506,
+          "volume": 0.00256,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 4.116666666666667,
+      "cue": "rewind",
+      "notes": [
+        {
+          "at": 0.005,
+          "hz": 659,
+          "end": 657.682,
+          "life": 0.16,
+          "volume": 0.026,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1321.2949999999998,
+          "end": 1318,
+          "life": 0.06559999999999999,
+          "volume": 0.00728,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1983.59,
+          "end": 1977,
+          "life": 0.0368,
+          "volume": 0.00208,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 440,
+          "end": 439.12,
+          "life": 0.22,
+          "volume": 0.032,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 882.1999999999999,
+          "end": 880,
+          "life": 0.09019999999999999,
+          "volume": 0.008960000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 1324.3999999999999,
+          "end": 1320,
+          "life": 0.0506,
+          "volume": 0.00256,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 4.199999999999999,
+      "cue": "rewind",
+      "notes": [
+        {
+          "at": 0.005,
+          "hz": 659,
+          "end": 657.682,
+          "life": 0.16,
+          "volume": 0.026,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1321.2949999999998,
+          "end": 1318,
+          "life": 0.06559999999999999,
+          "volume": 0.00728,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.005,
+          "hz": 1983.59,
+          "end": 1977,
+          "life": 0.0368,
+          "volume": 0.00208,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 440,
+          "end": 439.12,
+          "life": 0.22,
+          "volume": 0.032,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 882.1999999999999,
+          "end": 880,
+          "life": 0.09019999999999999,
+          "volume": 0.008960000000000001,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.049,
+          "hz": 1324.3999999999999,
+          "end": 1320,
+          "life": 0.0506,
+          "volume": 0.00256,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 5.149999999999999,
+      "cue": "touch",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 840,
+          "end": 510,
+          "life": 0.064,
+          "volume": 0.029,
+          "attack": 0.002,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 6.349999999999998,
+      "cue": "focus",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 783.99,
+          "end": 782.42202,
+          "life": 0.28,
+          "volume": 0.034,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1571.89995,
+          "end": 1567.98,
+          "life": 0.1148,
+          "volume": 0.009520000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 2359.8098999999997,
+          "end": 2351.9700000000003,
+          "life": 0.06440000000000001,
+          "volume": 0.00272,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 7,
+      "cue": "focus",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 880,
+          "end": 878.24,
+          "life": 0.28,
+          "volume": 0.034,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1764.3999999999999,
+          "end": 1760,
+          "life": 0.1148,
+          "volume": 0.009520000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 2648.7999999999997,
+          "end": 2640,
+          "life": 0.06440000000000001,
+          "volume": 0.00272,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 7.649999999999999,
+      "cue": "focus",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 987.77,
+          "end": 985.79446,
+          "life": 0.28,
+          "volume": 0.034,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1980.47885,
+          "end": 1975.54,
+          "life": 0.1148,
+          "volume": 0.009520000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 2973.1877,
+          "end": 2963.31,
+          "life": 0.06440000000000001,
+          "volume": 0.00272,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 8.3,
+      "cue": "focus",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 1174.66,
+          "end": 1172.31068,
+          "life": 0.28,
+          "volume": 0.034,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 2355.1933,
+          "end": 2349.32,
+          "life": 0.1148,
+          "volume": 0.009520000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 3535.7266,
+          "end": 3523.9800000000005,
+          "life": 0.06440000000000001,
+          "volume": 0.00272,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 8.95,
+      "cue": "focus",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 587.33,
+          "end": 586.15534,
+          "life": 0.28,
+          "volume": 0.034,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1177.59665,
+          "end": 1174.66,
+          "life": 0.1148,
+          "volume": 0.009520000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 1767.8633,
+          "end": 1761.9900000000002,
+          "life": 0.06440000000000001,
+          "volume": 0.00272,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    },
+    {
+      "time": 9.599999999999998,
+      "cue": "done",
+      "notes": [
+        {
+          "at": 0,
+          "hz": 293.66,
+          "end": 293.07268000000005,
+          "life": 1.5,
+          "volume": 0.033,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 588.7883,
+          "end": 587.32,
+          "life": 0.615,
+          "volume": 0.009240000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0,
+          "hz": 883.9166,
+          "end": 880.98,
+          "life": 0.34500000000000003,
+          "volume": 0.00264,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.074,
+          "hz": 440,
+          "end": 439.12,
+          "life": 1.5,
+          "volume": 0.033,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.074,
+          "hz": 882.1999999999999,
+          "end": 880,
+          "life": 0.615,
+          "volume": 0.009240000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.074,
+          "hz": 1324.3999999999999,
+          "end": 1320,
+          "life": 0.34500000000000003,
+          "volume": 0.00264,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.148,
+          "hz": 587.33,
+          "end": 586.15534,
+          "life": 1.5,
+          "volume": 0.033,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.148,
+          "hz": 1177.59665,
+          "end": 1174.66,
+          "life": 0.615,
+          "volume": 0.009240000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.148,
+          "hz": 1767.8633,
+          "end": 1761.9900000000002,
+          "life": 0.34500000000000003,
+          "volume": 0.00264,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.22199999999999998,
+          "hz": 739.99,
+          "end": 738.51002,
+          "life": 1.5,
+          "volume": 0.033,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.22199999999999998,
+          "hz": 1483.67995,
+          "end": 1479.98,
+          "life": 0.615,
+          "volume": 0.009240000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.22199999999999998,
+          "hz": 2227.3698999999997,
+          "end": 2219.9700000000003,
+          "life": 0.34500000000000003,
+          "volume": 0.00264,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.296,
+          "hz": 880,
+          "end": 878.24,
+          "life": 1.5,
+          "volume": 0.033,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.296,
+          "hz": 1764.3999999999999,
+          "end": 1760,
+          "life": 0.615,
+          "volume": 0.009240000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.296,
+          "hz": 2648.7999999999997,
+          "end": 2640,
+          "life": 0.34500000000000003,
+          "volume": 0.00264,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.37,
+          "hz": 1174.66,
+          "end": 1172.31068,
+          "life": 1.5,
+          "volume": 0.033,
+          "attack": 0.006,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.37,
+          "hz": 2355.1933,
+          "end": 2349.32,
+          "life": 0.615,
+          "volume": 0.009240000000000002,
+          "attack": 0.004,
+          "wave": "sine",
+          "pan": 0
+        },
+        {
+          "at": 0.37,
+          "hz": 3535.7266,
+          "end": 3523.9800000000005,
+          "life": 0.34500000000000003,
+          "volume": 0.00264,
+          "attack": 0.003,
+          "wave": "sine",
+          "pan": 0
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "frame": 102,
+      "target": "#run",
+      "hit": [
+        "infer",
+        "推演模式"
+      ],
+      "at": {
+        "x": 1355,
+        "y": 33.5
+      }
+    },
+    {
+      "frame": 765,
+      "target": "#side button[data-act=\"finishInference\"]",
+      "hit": [
+        "finishInference",
+        null
+      ],
+      "at": {
+        "x": 1255,
+        "y": 754
+      }
+    },
+    {
+      "frame": 40,
+      "target": "#top button[data-act=\"undo\"]",
+      "hit": [
+        "undo",
+        "撤销"
+      ],
+      "at": {
+        "x": 1123,
+        "y": 33.5
+      }
+    },
+    {
+      "frame": 59,
+      "name": "undo last derivation",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 23,
+        "edges": 28,
+        "visible": 23,
+        "revision": 12,
+        "selection": []
+      }
+    },
+    {
+      "frame": 80,
+      "target": "#top button[data-act=\"redo\"]",
+      "hit": [
+        "redo",
+        "重做"
+      ],
+      "at": {
+        "x": 1163,
+        "y": 33.5
+      }
+    },
+    {
+      "frame": 98,
+      "name": "redo last derivation",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 24,
+        "edges": 30,
+        "visible": 24,
+        "revision": 13,
+        "selection": []
+      }
+    },
+    {
+      "frame": 140,
+      "target": ".time-title",
+      "hit": [
+        "timeline",
+        "时间轴"
+      ],
+      "at": {
+        "x": 531.5,
+        "y": 760
+      }
+    },
+    {
+      "frame": 181,
+      "target": "#timeline-list [data-act=pace][data-value=\"2\"]",
+      "hit": [
+        "pace",
+        null
+      ],
+      "at": {
+        "x": 656.53125,
+        "y": 487.90625
+      }
+    },
+    {
+      "frame": 195,
+      "control": "time",
+      "aim": 7,
+      "start": {
+        "x": 857.5,
+        "y": 760
+      },
+      "end": {
+        "x": 766.6666666666666,
+        "y": 760
+      }
+    },
+    {
+      "frame": 278,
+      "name": "seek to an earlier revision",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 19,
+        "edges": 20,
+        "visible": 19,
+        "revision": 8,
+        "selection": []
+      }
+    },
+    {
+      "frame": 305,
+      "target": "#expand",
+      "hit": [
+        "timeline",
+        "展开历史记录"
+      ],
+      "at": {
+        "x": 938,
+        "y": 760
+      }
+    },
+    {
+      "frame": 347,
+      "target": "#play",
+      "hit": [
+        "play",
+        "回放历史"
+      ],
+      "at": {
+        "x": 606.5,
+        "y": 760
+      }
+    },
+    {
+      "frame": 595,
+      "name": "play through to present",
+      "state": {
+        "doc": "人机共生研究",
+        "canvas": {
+          "x": 0,
+          "y": 68,
+          "width": 1440,
+          "height": 742,
+          "top": 68,
+          "right": 1440,
+          "bottom": 810,
+          "left": 0
+        },
+        "nodes": 24,
+        "edges": 30,
+        "visible": 24,
+        "revision": 13,
+        "selection": []
+      }
+    }
+  ],
+  "errors": [],
+  "physicsDelivery": "wall clock",
+  "browser": "159.0.8154.113",
+  "css": [
+    1440,
+    810
+  ],
+  "deviceScaleFactor": 1.3333333333333333,
+  "pixels": [
+    1920,
+    1080
+  ],
+  "description": "Unmodified offline application, Playwright input, deterministic 60 Hz animation clock. One Chromium compositor capture for each video frame. Runtime metrics captured separately on wall clock."
+}

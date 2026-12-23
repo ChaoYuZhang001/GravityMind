@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:gravitymind:document:1",
+  "title": "GravityMind · 引力思域 v1",
+  "description": "A self-contained knowledge graph. Coordinates are world-space rest positions. Edge references must exist. Identifiers are unique within their collection.",
+  "type": "object",
+  "required": ["format", "version", "name", "nodes", "edges"],
+  "properties": {
+    "format": { "const": "gravitymind" },
+    "version": { "const": 1 },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "\\S" },
+    "nodes": { "type": "array", "maxItems": 20000, "items": { "$ref": "#/$defs/node" } },
+    "edges": { "type": "array", "maxItems": 100000, "items": { "$ref": "#/$defs/edge" } },
+    "exclusions": {
+      "type": "array",
+      "maxItems": 100000,
+      "default": [],
+      "description": "Unordered pairs that should not be automatically linked.",
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "uniqueItems": true,
+        "items": { "$ref": "#/$defs/id" }
+      }
+    },
+    "view": {
+      "type": "object",
+      "required": ["x", "y", "zoom"],
+      "properties": {
+        "x": { "$ref": "#/$defs/coordinate" },
+        "y": { "$ref": "#/$defs/coordinate" },
+        "zoom": { "type": "number", "minimum": 0.00001, "maximum": 12 }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-zA-Z0-9_.:-]{1,96}$" },
+    "coordinate": { "type": "number", "minimum": -10000000, "maximum": 10000000 },
+    "node": {
+      "type": "object",
+      "required": ["id", "title", "x", "y", "mass", "charge"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "\\S" },
+        "body": { "type": "string", "maxLength": 20000, "default": "" },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1, "maxLength": 32, "pattern": "\\S" },
+          "maxItems": 16,
+          "default": []
+        },
+        "x": { "$ref": "#/$defs/coordinate" },
+        "y": { "$ref": "#/$defs/coordinate" },
+        "mass": { "type": "number", "minimum": 0.5, "maximum": 12 },
+        "charge": { "type": "number", "minimum": -5, "maximum": 5 },
+        "color": { "enum": ["blue", "purple", "teal", "orange", "rose", "slate"], "default": "blue" },
+        "glyph": {
+          "enum": [
+            "none",
+            "orbit",
+            "brain",
+            "cpu",
+            "spark",
+            "shield",
+            "idea",
+            "book",
+            "user",
+            "sprout",
+            "globe",
+            "heart",
+            "flask",
+            "layers",
+            "compass",
+            "target"
+          ],
+          "default": "none"
+        },
+        "pinned": { "type": "boolean", "default": false },
+        "trace": {
+          "type": "object",
+          "required": ["rule", "parents", "rationale", "depth"],
+          "properties": {
+            "rule": { "type": "string", "maxLength": 80, "minLength": 1, "pattern": "\\S" },
+            "parents": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/id" } },
+            "rationale": { "type": "string", "maxLength": 2000 },
+            "depth": { "type": "integer", "minimum": 1, "maximum": 100000 }
+          }
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "required": ["id", "from", "to", "kind"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "from": { "$ref": "#/$defs/id" },
+        "to": { "$ref": "#/$defs/id" },
+        "kind": { "enum": ["attract", "conflict", "derive"] },
+        "strength": { "type": "number", "minimum": 0, "maximum": 1, "default": 0.75 },
+        "source": { "enum": ["manual", "semantic", "inference"], "default": "manual" },
+        "reason": { "type": "string", "maxLength": 2000, "default": "" },
+        "rest": { "type": "number", "minimum": 0, "maximum": 30000000 },
+        "bend": { "type": "number", "minimum": -1, "maximum": 1 }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "browser": "159.0.8154.113",
+  "engine": "chrome",
+  "build": "11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d",
+  "input": {
+    "sha256": "6b16d2ccd5d66974df62744f4e02adde6444fc83d4e5acded00364eff1978b3b",
+    "bytes": 349146,
+    "nodes": 2400,
+    "edges": 1
+  },
+  "checks": [
+    "2,400 ideas imported with one manual edge, one exclusion, all visible",
+    "semantic analysis cancelled without a partial revision",
+    "CJK and English conflicts, affinity, exclusions and manual overrides after a full semantic rebuild",
+    "whole-graph undo and redo return identical nodes, edges and exclusions",
+    "three live reaction steps on the large canvas, previous result used as a premise",
+    "IndexedDB restores the five-revision book and derived provenance on reload",
+    "native JSON download and reimport into a new one-revision workspace preserve the whole graph"
+  ],
+  "rendering": "WebGL 2",
+  "analysis": {
+    "edges": 7183,
+    "semantic": 7182,
+    "conflict": 3
+  },
+  "chain": [
+    {
+      "title": "分阶段预算试验",
+      "rule": "冲突调和",
+      "depth": 1
+    },
+    {
+      "title": "共享单车的验证指标",
+      "rule": "条件展开",
+      "depth": 2
+    },
+    {
+      "title": "共享单车的验证指标的对照组",
+      "rule": "反事实验证",
+      "depth": 3
+    }
+  ],
+  "reorderedKeys": 3,
+  "equalFields": true,
+  "exported": {
+    "nodes": 2403,
+    "edges": 7189,
+    "bytes": 2479100,
+    "reimportMatches": true
+  },
+  "httpRequests": 0,
+  "errors": []
+}

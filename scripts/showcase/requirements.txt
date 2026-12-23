@@ -1,0 +1,4 @@
+numpy==2.0.2
+scipy==1.13.1
+imageio-ffmpeg==0.6.0
+fonttools==4.60.2

@@ -1,0 +1,80 @@
+✓ Lockfile passes supply-chain policies (verified 1h ago)
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +10
+++++++++++
+Packages are cloned from the content-addressable store to the virtual store.
+  Content-addressable store is at: ~/Library/pnpm/store/v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 10, reused 7, downloaded 0, added 5
+Progress: resolved 10, reused 9, downloaded 0, added 8
+Progress: resolved 10, reused 10, downloaded 0, added 9
+Progress: resolved 10, reused 10, downloaded 0, added 10
+Progress: resolved 10, reused 10, downloaded 0, added 10, done
+
+devDependencies:
++ ajv 8.17.1
++ esbuild 0.25.12
++ lucide 1.8.0
++ playwright-core 1.62.1
++ typescript 5.9.3
+
+Done in 21.9s using pnpm v11.25.0
+$ pnpm run typecheck && pnpm run build && pnpm test
+$ tsc --noEmit
+$ node scripts/build.mjs
+GravityMind  ·  dist/index.html  ·  225.9 KiB
+$ node scripts/test.mjs
+{ theta: 0, relativeRMS: 9.380625278434383e-16, interactions: 261632 }
+{ theta: 0.72, relativeRMS: 0.03355234970348817, interactions: 22992 }
+{ theta: 0.84, relativeRMS: 0.05490068569436897, interactions: 18506 }
+2400, ms {
+  p50: 43.76409199999944,
+  p95: 100.88100399999985,
+  visits: 142531,
+  quadratic: 5757600
+}
+✔ Barnes–Hut θ=0 and approximate mixed charge acceleration versus independent all-pairs (475.454449ms)
+✔ finite results with empty, coincident and pinned particles (466.072598ms)
+✔ charge sign changes direction, larger source mass increases acceleration (36.337183ms)
+✔ semantic spring pulls distant concepts together, contradictions repel (4.541501ms)
+✔ classify Chinese synonyms, polar propositions and English negation (31.330021ms)
+✔ automatic links respect manual overrides and suppressions (144.544236ms)
+✔ three-step reaction uses the previous result as a premise and preserves provenance (58.687344ms)
+✔ undo, redo, scrub, branch, history bound (110.625352ms)
+✔ valid round trip, malformed and dangling references rejected (13.3819ms)
+✔ stress scene has valid topology, stable integrator and subquadratic work (5152.218045ms)
+✔ open schema agrees with the sample, minimal document, 2400-node graph and generated trace (1915.463728ms)
+✔ zoom keeps arbitrary off-center points under the cursor in both orientations (2.274836ms)
+✔ derived node avoids the conflict midpoint and does not cover its badge (15.254005ms)
+✔ repeated layout from one revision yields identical results (6.715005ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10508.360057
+PASS bit-identical rebuild in fresh source-only directory
+$ node scripts/report/generate.mjs
+verification/index.html 11 runs, 31074 frame intervals
+PASS rebuilt standalone frame inspector
+┌─────────┬─────────────────────────────────┬───────┬───────────┬─────────┬────────┬──────┬────────┬───────┐
+│ (index) │ name                            │ count │ intervals │ seconds │ fps    │ p95  │ over25 │ steps │
+├─────────┼─────────────────────────────────┼───────┼───────────┼─────────┼────────┼──────┼────────┼───────┤
+│ 0       │ 'wheel-chrome'                  │ 2400  │ 3600      │ 59.998  │ 60.002 │ 16.7 │ 0      │ 2156  │
+│ 1       │ 'wheel-webkit'                  │ 2400  │ 2662      │ 44.995  │ 59.162 │ 26   │ 149    │ 1681  │
+│ 2       │ 'scale-1'                       │ 2400  │ 1801      │ 30.016  │ 60.002 │ 16.7 │ 0      │ 1078  │
+│ 3       │ 'scale-1'                       │ 5000  │ 1801      │ 30.015  │ 60.003 │ 16.7 │ 0      │ 479   │
+│ 4       │ 'scale-1'                       │ 10000 │ 1801      │ 30.016  │ 60.002 │ 16.7 │ 0      │ 223   │
+│ 5       │ 'retina'                        │ 2400  │ 1801      │ 30.015  │ 60.002 │ 16.7 │ 0      │ 907   │
+│ 6       │ 'webkit-scale'                  │ 2400  │ 1182      │ 20.002  │ 59.094 │ 26   │ 61     │ 940   │
+│ 7       │ 'capacity'                      │ 20000 │ 1779      │ 30.015  │ 59.27  │ 16.7 │ 8      │ 67    │
+│ 8       │ 'panel-scale'                   │ 2400  │ 660       │ 11.016  │ 59.911 │ 16.8 │ 1      │ 531   │
+│ 9       │ 'endurance-chrome / frameClock' │ 2400  │ 6788      │ 117.545 │ 57.748 │ 16.8 │ 20     │ 2453  │
+│ 10      │ 'endurance-chrome / afterDraw'  │ 2400  │ 6788      │ 117.545 │ 57.748 │ 19.2 │ 26     │ 2453  │
+│ 11      │ 'endurance-repeat / frameClock' │ 2400  │ 7199      │ 120.012 │ 59.986 │ 16.8 │ 2      │ 2535  │
+│ 12      │ 'endurance-repeat / afterDraw'  │ 2400  │ 7199      │ 120.014 │ 59.985 │ 18.8 │ 3      │ 2535  │
+└─────────┴─────────────────────────────────┴───────┴───────────┴─────────┴────────┴──────┴────────┴───────┘
+Verified benchmark summaries from raw frames. Build SHA-256 11d588bc84f05ee228d6604bfd40f7b21391fd1beb94ac5ab97380a1963fb01d
